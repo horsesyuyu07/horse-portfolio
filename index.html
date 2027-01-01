@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
-
   <style>
     :root {
       --forest: #173B2A;
@@ -22,12 +21,9 @@
       --gold-light: #D4B46A;
       --gold-sub: #B8A26B;
       --text-main: #1A1A1A;
+      --local-crimson: #8B1E1E;
     }
-
-    * {
-      box-sizing: border-box;
-    }
-
+    * { box-sizing: border-box; }
     body {
       font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: #EFECE4;
@@ -36,19 +32,8 @@
       padding: 8px 6px 16px;
       min-height: 100vh;
     }
-
-    .font-serif-jp {
-      font-family: 'Noto Serif JP', 'Yu Mincho', '游明朝', serif;
-    }
-
-    /* Compact 1-Screen Shell */
-    .app-shell {
-      width: 100%;
-      max-width: 580px;
-      margin: 0 auto;
-    }
-
-    /* Portfolio Card */
+    .font-serif-jp { font-family: 'Noto Serif JP', 'Yu Mincho', '游明朝', serif; }
+    .app-shell { width: 100%; max-width: 580px; margin: 0 auto; }
     .portfolio-card {
       width: 100%;
       background-color: var(--card-frame);
@@ -56,8 +41,6 @@
       padding: 6px 7px 7px;
       border-radius: 6px;
     }
-
-    /* Deep Forest Green Header Banner */
     .header-banner {
       background-color: var(--forest);
       padding: 5px 6px;
@@ -65,13 +48,7 @@
       position: relative;
       border-radius: 2px;
     }
-
-    .header-ornament-box {
-      position: relative;
-      padding: 8px 14px 7px;
-      text-align: center;
-    }
-
+    .header-ornament-box { position: relative; padding: 8px 14px 7px; text-align: center; }
     .header-title {
       color: var(--gold-light);
       font-size: clamp(17px, 4.2vw, 22px);
@@ -79,7 +56,6 @@
       letter-spacing: 0.06em;
       margin: 0;
     }
-
     .header-subtitle {
       color: var(--gold-sub);
       font-size: clamp(8px, 1.9vw, 9.5px);
@@ -87,8 +63,6 @@
       margin-top: 2px;
       text-transform: uppercase;
     }
-
-    /* Separate Account Name Bar (Above Portfolio Header) */
     .account-bar {
       background: linear-gradient(180deg, #FBF9F2 0%, #F1E8D2 100%);
       border: 1.5px solid var(--gold-border);
@@ -98,16 +72,8 @@
       cursor: pointer;
       transition: filter 0.15s ease, border-color 0.15s ease;
     }
-
-    .account-bar:hover {
-      filter: brightness(0.98);
-      border-color: var(--forest);
-    }
-
-    .account-bar.hidden {
-      display: none;
-    }
-
+    .account-bar:hover { filter: brightness(0.98); border-color: var(--forest); }
+    .account-bar.hidden { display: none; }
     .account-bar-inner {
       display: flex;
       align-items: center;
@@ -116,7 +82,6 @@
       border: 0.75px solid rgba(197, 160, 89, 0.75);
       padding: 6px 14px;
     }
-
     .account-bar-avatar {
       width: 34px;
       height: 34px;
@@ -127,18 +92,8 @@
       flex-shrink: 0;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
     }
-
-    .account-bar-avatar.hidden {
-      display: none;
-    }
-
-    .account-bar-diamond {
-      color: var(--gold-border);
-      font-size: 9px;
-      line-height: 1;
-      flex-shrink: 0;
-    }
-
+    .account-bar-avatar.hidden { display: none; }
+    .account-bar-diamond { color: var(--gold-border); font-size: 9px; line-height: 1; flex-shrink: 0; }
     .account-bar-text {
       display: inline-flex;
       align-items: baseline;
@@ -147,22 +102,8 @@
       gap: 3px;
       line-height: 1.25;
     }
-
-    .account-bar-name {
-      color: var(--forest);
-      font-size: clamp(16px, 4vw, 20px);
-      font-weight: 700;
-      letter-spacing: 0.06em;
-    }
-
-    .account-bar-suffix {
-      color: #6B5324;
-      font-size: clamp(12px, 2.9vw, 14.5px);
-      font-weight: 700;
-      letter-spacing: 0.08em;
-    }
-
-    /* 3-Column Portfolio Table */
+    .account-bar-name { color: var(--forest); font-size: clamp(16px, 4vw, 20px); font-weight: 700; letter-spacing: 0.06em; }
+    .account-bar-suffix { color: #6B5324; font-size: clamp(12px, 2.9vw, 14.5px); font-weight: 700; letter-spacing: 0.08em; }
     .portfolio-table {
       width: 100%;
       border-collapse: collapse;
@@ -170,7 +111,6 @@
       border: 1px solid var(--gold-border);
       background-color: var(--ivory-light);
     }
-
     .portfolio-table thead th {
       background-color: var(--forest);
       color: #FFFFFF;
@@ -181,39 +121,28 @@
       font-size: clamp(11.5px, 2.7vw, 13.5px);
       letter-spacing: 0.05em;
     }
-
-    .portfolio-table tbody tr:nth-child(odd) td {
-      background-color: var(--ivory-light);
-    }
-
-    .portfolio-table tbody tr:nth-child(even) td {
-      background-color: var(--ivory-alt);
-    }
-
+    .portfolio-table tbody tr:nth-child(odd) td { background-color: var(--ivory-light); }
+    .portfolio-table tbody tr:nth-child(even) td { background-color: var(--ivory-alt); }
     .portfolio-table tbody td {
       border: 1px solid var(--gold-border);
       vertical-align: top;
-      padding: 5px 10px 5px 8px;
+      padding: 5px 8px;
       overflow: hidden;
     }
-
-    @media (min-width: 500px) {
-      .portfolio-table tbody td {
-        padding: 5px 12px 5px 9px;
-      }
+    .portfolio-table tbody td.age-cell { vertical-align: middle; text-align: center; padding: 4px 2px; }
+    .portfolio-table tbody td.club-cell { vertical-align: middle; text-align: center; padding: 5px 3px; }
+    .club-cell-stack { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+    .club-cell-silk { width: 26px; height: 20px; display: block; object-fit: contain; }
+    .club-cell-name {
+      font-size: clamp(9.5px, 2.2vw, 11.5px);
+      font-weight: 700;
+      color: var(--forest);
+      line-height: 1.2;
+      word-break: break-word;
+      max-width: 100%;
     }
-
-    .portfolio-table tbody td.age-cell {
-      vertical-align: middle;
-      text-align: center;
-      padding: 4px 2px;
-    }
-
-    .portfolio-table tbody td.empty-dash-cell {
-      vertical-align: middle;
-      text-align: center;
-    }
-
+    .club-cell-count { font-size: clamp(9.5px, 2.1vw, 11px); font-weight: 500; color: #5C5343; line-height: 1.1; }
+    .portfolio-table tbody td.empty-dash-cell { vertical-align: middle; text-align: center; }
     .portfolio-table tfoot td {
       background: linear-gradient(90deg, #D5B567, #E3CA85, #D5B567);
       border: 1px solid var(--gold-border);
@@ -224,16 +153,7 @@
       padding: 5px 4px;
       font-size: clamp(11.5px, 2.7vw, 13.5px);
     }
-
-    /* Horse List & Strict Single-Line Rows */
-    .horse-list {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      align-items: flex-start;
-      width: 100%;
-    }
-
+    .horse-list { display: flex; flex-direction: column; gap: 3px; align-items: flex-start; width: 100%; }
     .horse-row {
       display: flex;
       align-items: center;
@@ -245,111 +165,87 @@
       cursor: pointer;
       transition: background-color 0.15s ease;
     }
-
-    .horse-row:hover {
-      background-color: rgba(197, 160, 89, 0.24);
-    }
-
-    .horse-row:focus-visible {
-      outline: 2px solid var(--forest);
-      background-color: rgba(197, 160, 89, 0.24);
-    }
-
+    .horse-row:hover { background-color: rgba(197, 160, 89, 0.24); }
+    .horse-row:focus-visible { outline: 2px solid var(--forest); background-color: rgba(197, 160, 89, 0.24); }
     .horse-name {
       font-weight: 700;
       color: #1A1A1A;
-      font-size: clamp(11.5px, 2.85vw, 16px);
+      font-size: clamp(11.5px, 2.85vw, 15.5px);
       line-height: 1.3;
       white-space: nowrap;
-      letter-spacing: 0;
     }
-
-    /* Crisp Jockey Silks Icon (~24x19px) */
-    .silk-svg,
-    .silk-img {
-      width: 24px;
-      height: 19px;
-      margin-right: 6px;
+    .silk-img { width: 24px; height: 19px; margin-right: 6px; flex-shrink: 0; display: block; object-fit: contain; }
+    .icon-preview-box .silk-img { margin-right: 0; }
+    .medal-img { width: 19px; height: 19px; margin-left: 5px; flex-shrink: 0; display: block; object-fit: contain; }
+    .age-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--forest);
+      color: var(--ivory-light);
+      border: 1px solid var(--gold-border);
+      font-size: 10px;
+      font-weight: 700;
+      line-height: 1.2;
+      min-width: 28px;
+      padding: 1px 4px;
+      border-radius: 3px;
+      margin-right: 5px;
       flex-shrink: 0;
-      display: block;
-      object-fit: contain;
     }
-
-    /* Center preview icons inside settings & modal boxes */
-    .icon-preview-box .silk-svg,
-    .icon-preview-box .silk-img {
-      margin-right: 0;
-    }
-
-    /* Pre-rendered High-DPI Gold Coin Image */
-    .medal-img {
-      width: 19px;
-      height: 19px;
-      margin-left: 5px;
+    /* Local Racing Badge ("地方") */
+    .local-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--local-crimson);
+      color: #FFFFFF;
+      border: 1px solid var(--gold-border);
+      font-size: 9.5px;
+      font-weight: 700;
+      line-height: 1.15;
+      padding: 1px 4px;
+      border-radius: 3px;
+      margin-left: 4px;
       flex-shrink: 0;
-      display: block;
-      object-fit: contain;
+      letter-spacing: 0.02em;
     }
-
     @media (max-width: 440px) {
-      .silk-svg,
-      .silk-img {
-        width: 18px;
-        height: 14px;
-        margin-right: 3px;
-      }
-      .medal-img {
-        width: 15px;
-        height: 15px;
-        margin-left: 3px;
-      }
-      .horse-name {
-        font-size: clamp(10px, 2.65vw, 14px);
-      }
-      .portfolio-table tbody td {
-        padding: 4px 4px 4px 4px;
-      }
-      .horse-row {
-        padding: 1px 2px 1px 1px;
-      }
+      .silk-img { width: 18px; height: 14px; margin-right: 3px; }
+      .club-cell-silk { width: 22px; height: 17px; }
+      .age-badge { font-size: 9px; min-width: 24px; padding: 0 3px; margin-right: 3px; }
+      .local-badge { font-size: 8.5px; padding: 0.5px 3px; margin-left: 3px; }
+      .medal-img { width: 15px; height: 15px; margin-left: 3px; }
+      .horse-name { font-size: clamp(10px, 2.65vw, 14px); }
+      .portfolio-table tbody td { padding: 4px; }
+      .horse-row { padding: 1px 2px 1px 1px; }
     }
-
-    .modal-backdrop {
-      background-color: rgba(23, 59, 42, 0.55);
-      backdrop-filter: blur(2px);
-    }
-
-    #toast {
-      transition: opacity 0.25s ease, transform 0.25s ease;
-    }
+    .modal-backdrop { background-color: rgba(23, 59, 42, 0.55); backdrop-filter: blur(2px); }
+    #toast { transition: opacity 0.25s ease, transform 0.25s ease; }
   </style>
 </head>
 <body>
-
   <div class="app-shell">
-    <!-- Compact Toolbar (Sticky for large rosters) -->
-    <div class="sticky top-2 z-30 mb-2 flex flex-wrap items-center justify-between gap-1.5 rounded-lg border border-[#C5A059] bg-[#FBF9F2]/95 backdrop-blur-sm px-2.5 py-1.5 shadow-md">
+    <!-- Sticky Compact Toolbar -->
+    <div class="sticky top-2 z-30 mb-2 flex flex-wrap items-center justify-between gap-1.5 rounded-lg border border-[#C5A059] bg-[#FBF9F2]/95 backdrop-blur-sm px-2 py-1.5 shadow-md">
       <div class="flex flex-wrap items-center gap-1.5">
-        <button id="btn-account-settings" type="button" class="inline-flex items-center gap-1 rounded-md bg-[#173B2A] px-2.5 py-1 text-xs font-bold text-white shadow-sm hover:bg-[#0E2519] active:scale-95 transition">
-          ＋ ニックネームを追加
-        </button>
-        <button id="btn-add-horse" type="button" class="inline-flex items-center gap-1 rounded-md bg-[#173B2A] px-2.5 py-1 text-xs font-bold text-white shadow-sm hover:bg-[#0E2519] active:scale-95 transition">
-          ＋ 出資馬を追加
-        </button>
-        <button id="btn-icon-settings" type="button" class="inline-flex items-center gap-1 rounded-md border border-[#C5A059] bg-white px-2.5 py-1 text-xs font-bold text-[#173B2A] shadow-sm hover:bg-[#F3ECE0] active:scale-95 transition">
-          ＋ クラブ追加
-        </button>
+        <button id="btn-account-settings" type="button" class="inline-flex items-center rounded-md bg-[#173B2A] px-2.5 py-1 text-[11px] font-bold text-white shadow-sm hover:bg-[#0E2519] active:scale-95 transition">＋ ニックネーム</button>
+        <button id="btn-add-horse" type="button" class="inline-flex items-center rounded-md bg-[#173B2A] px-2.5 py-1 text-[11px] font-bold text-white shadow-sm hover:bg-[#0E2519] active:scale-95 transition">＋ 出資馬を追加</button>
+        <!-- View Mode Toggle -->
+        <div class="inline-flex rounded-md border border-[#C5A059] bg-white p-0.5 shadow-sm" role="group" aria-label="表示モード切替">
+          <button id="btn-view-age" type="button" class="rounded px-2 py-0.5 text-[11px] font-bold transition bg-[#173B2A] text-[#FBF9F2]">世代別</button>
+          <button id="btn-view-club" type="button" class="rounded px-2 py-0.5 text-[11px] font-bold transition bg-white text-[#173B2A] hover:bg-[#F3ECE0]">クラブ別</button>
+        </div>
       </div>
       <div class="flex items-center gap-1.5">
-        <button id="btn-export-png" type="button" class="inline-flex items-center gap-1 rounded-md border border-[#C5A059] bg-[#D4B46A] px-2.5 py-1 text-xs font-bold text-[#1A1A1A] shadow-sm hover:bg-[#c8a556] active:scale-95 transition">
-          画像保存
-        </button>
+        <button id="btn-csv-modal" type="button" class="hidden inline-flex items-center rounded-md border border-[#C5A059] bg-white px-2.5 py-1 text-[11px] font-bold text-[#173B2A] shadow-sm hover:bg-[#F3ECE0] active:scale-95 transition">CSV</button>
+        <button id="btn-export-png" type="button" class="inline-flex items-center rounded-md border border-[#C5A059] bg-[#D4B46A] px-2.5 py-1 text-[11px] font-bold text-[#1A1A1A] shadow-sm hover:bg-[#c8a556] active:scale-95 transition">画像保存</button>
       </div>
     </div>
 
     <!-- Portfolio Card -->
     <main id="portfolio-card" class="portfolio-card">
-      <!-- Independent Nickname Section -->
+      <!-- Independent Nickname Bar -->
       <div id="header-account-wrap" class="account-bar hidden" role="button" tabindex="0" title="クリックしてニックネーム・アイコンを編集">
         <div class="account-bar-inner">
           <span class="account-bar-diamond" aria-hidden="true">◆</span>
@@ -361,7 +257,7 @@
         </div>
       </div>
 
-      <!-- Deep Forest Green Header with Double Gold Border & Concave Corners -->
+      <!-- Deep Forest Green Header Banner -->
       <header class="header-banner">
         <div class="header-ornament-box">
           <svg class="pointer-events-none absolute inset-0 h-full w-full" preserveAspectRatio="none" viewBox="0 0 540 56" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -372,21 +268,17 @@
             <path d="M1.5,44 A10.5,10.5 0 0,1 12,54.5" fill="none" stroke="#C5A059" stroke-width="1.3"/>
             <path d="M528,54.5 A10.5,10.5 0 0,1 538.5,44" fill="none" stroke="#C5A059" stroke-width="1.3"/>
           </svg>
-          <h1 class="font-serif-jp header-title relative z-10 font-bold">
-            出資馬 世代別ポートフォリオ
-          </h1>
-          <p class="header-subtitle relative z-10 font-medium">
-            RACEHORSE GENERATIONAL PORTFOLIO
-          </p>
+          <h1 id="header-title-text" class="font-serif-jp header-title relative z-10 font-bold">出資馬 世代別ポートフォリオ</h1>
+          <p id="header-subtitle-text" class="header-subtitle relative z-10 font-medium">RACEHORSE GENERATIONAL PORTFOLIO</p>
         </div>
       </header>
 
       <!-- 3-Column Portfolio Table -->
-      <table class="portfolio-table" aria-label="出資馬 世代別ポートフォリオ">
+      <table class="portfolio-table" aria-label="出資馬ポートフォリオ">
         <thead>
           <tr>
-            <th style="width: 10%;">世代</th>
-            <th style="width: 45%;">
+            <th id="th-col-left" style="width: 10%;">世代</th>
+            <th id="th-col-colt" style="width: 45%;">
               <div class="flex items-center justify-center gap-1.5">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M18.6 7.2c-.6-1.3-1.6-2.2-2.9-2.6l-.8-1.9-1.4 1.3-1.5-1-.6 1.7C9.3 5.5 7.7 7.3 6.8 10L5 15.2l2.1.8.8-2c.2 1.8.7 3.6 1.4 5.2h8.6l-.6-4.1c1.2-1.3 2-3.1 2.1-5 .1-1-.2-2-.8-2.9z" fill="#D4B46A"/>
@@ -395,7 +287,7 @@
                 <span>牡馬</span>
               </div>
             </th>
-            <th style="width: 45%;">
+            <th id="th-col-filly" style="width: 45%;">
               <div class="flex items-center justify-center gap-1.5">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M18.6 7.2c-.6-1.3-1.6-2.2-2.9-2.6l-.8-1.9-1.4 1.3-1.5-1-.6 1.7C9.3 5.5 7.7 7.3 6.8 10L5 15.2l2.1.8.8-2c.2 1.8.7 3.6 1.4 5.2h8.6l-.6-4.1c1.2-1.3 2-3.1 2.1-5 .1-1-.2-2-.8-2.9z" fill="#C98A7E"/>
@@ -406,9 +298,7 @@
             </th>
           </tr>
         </thead>
-        <tbody id="portfolio-tbody">
-          <!-- Populated dynamically on load -->
-        </tbody>
+        <tbody id="portfolio-tbody"></tbody>
         <tfoot>
           <tr>
             <td id="total-all" class="leading-tight">
@@ -423,43 +313,47 @@
     </main>
   </div>
 
-  <!-- Add / Edit Horse Modal -->
+  <!-- Add / Edit Horse Modal (Single + Batch) -->
   <div id="horse-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="w-full max-w-sm rounded-xl border-2 border-[#C5A059] bg-[#FBF9F2] shadow-2xl overflow-hidden">
-      <div class="flex items-center justify-between bg-[#173B2A] px-4 py-2.5 text-[#D4B46A]">
-        <h2 id="modal-title" class="font-serif-jp text-base font-bold">馬の情報を編集</h2>
+    <div class="w-full max-w-sm max-h-[90vh] flex flex-col rounded-xl border-2 border-[#C5A059] bg-[#FBF9F2] shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between bg-[#173B2A] px-4 py-2.5 text-[#D4B46A] shrink-0">
+        <h2 id="modal-title" class="font-serif-jp text-base font-bold">出資馬を追加</h2>
         <button id="btn-close-modal" type="button" class="rounded p-1 text-white hover:bg-white/10" aria-label="閉じる">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <path d="M18 6L6 18M6 6l12 12"/>
-          </svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
 
-      <form id="horse-form" class="p-4 space-y-3.5">
+      <!-- Mode Switcher Tabs (Only shown when adding new horses) -->
+      <div id="horse-mode-tabs" class="grid grid-cols-2 border-b border-[#C5A059]/60 bg-[#F4EFE2] p-1 gap-1 shrink-0">
+        <button id="tab-single" type="button" class="rounded-md py-1.5 text-xs font-bold transition bg-[#173B2A] text-white shadow-sm">1頭ずつ</button>
+        <button id="tab-batch" type="button" class="rounded-md py-1.5 text-xs font-bold transition bg-transparent text-[#173B2A] hover:bg-white/60">まとめて追加</button>
+      </div>
+
+      <form id="horse-form" class="p-4 space-y-3 overflow-y-auto flex-1">
         <input type="hidden" id="edit-id">
 
-        <div>
+        <!-- Single Mode: Horse Name -->
+        <div id="single-name-wrap">
           <label for="edit-name" class="block text-xs font-bold text-[#173B2A] mb-1">馬名</label>
-          <input id="edit-name" type="text" required placeholder="例：ディープモンスター" class="w-full rounded-md border border-[#C5A059] bg-white px-3 py-1.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#173B2A]">
+          <input id="edit-name" type="text" placeholder="例：ディープモンスター" class="w-full rounded-md border border-[#C5A059] bg-white px-3 py-1.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#173B2A]">
         </div>
 
+        <!-- Shared: Age & Sex -->
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label for="edit-age" class="block text-xs font-bold text-[#173B2A] mb-1">世代（当歳=0〜12歳）</label>
+            <label for="edit-age" class="block text-xs font-bold text-[#173B2A] mb-1">世代（当歳〜10歳）</label>
             <select id="edit-age" class="w-full rounded-md border border-[#C5A059] bg-white px-3 py-1.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#173B2A]">
-              <option value="12">12歳</option>
-              <option value="11">11歳</option>
-              <option value="10">10歳</option>
-              <option value="9">9歳</option>
-              <option value="8">8歳</option>
-              <option value="7">7歳</option>
-              <option value="6">6歳</option>
-              <option value="5">5歳</option>
-              <option value="4">4歳</option>
-              <option value="3">3歳</option>
-              <option value="2">2歳</option>
-              <option value="1">1歳</option>
               <option value="0">当歳</option>
+              <option value="1">1歳</option>
+              <option value="2">2歳</option>
+              <option value="3">3歳</option>
+              <option value="4">4歳</option>
+              <option value="5">5歳</option>
+              <option value="6">6歳</option>
+              <option value="7">7歳</option>
+              <option value="8">8歳</option>
+              <option value="9">9歳</option>
+              <option value="10">10歳</option>
             </select>
           </div>
           <div>
@@ -470,15 +364,28 @@
             </select>
           </div>
         </div>
+        <p class="text-[10px] text-[#5C5343] -mt-2">※年が変わると自動で年齢が上がります</p>
 
-        <div>
-          <span class="block text-xs font-bold text-[#173B2A] mb-1.5">クラブ / 勝負服（全24標準クラブ＋追加クラブ）</span>
-          <div id="club-radio-list" class="grid grid-cols-2 gap-1.5 max-h-56 overflow-y-auto pr-0.5">
-            <!-- Populated dynamically -->
+        <!-- Shared: Local Racing Horse Checkbox -->
+        <label class="flex items-center justify-between rounded-lg border border-[#C5A059]/70 bg-white px-3 py-2 cursor-pointer hover:bg-[#FBF9F2] transition">
+          <div class="flex items-center gap-2">
+            <input id="edit-is-local" type="checkbox" class="h-4 w-4 rounded border-[#C5A059] accent-[#8B1E1E]">
+            <span class="text-xs font-bold text-[#173B2A]">地方所属馬</span>
           </div>
+          <div class="flex items-center gap-1.5 text-[11px] text-[#5C5343]">
+            <span>表示例：</span>
+            <span class="local-badge" style="margin-left: 0;">地方</span>
+          </div>
+        </label>
+
+        <!-- Shared: Club Radio Grid (Fixed 24 Standard Clubs) -->
+        <div>
+          <span class="block text-xs font-bold text-[#173B2A] mb-1.5">クラブ / 勝負服（標準24クラブ）</span>
+          <div id="club-radio-list" class="grid grid-cols-2 gap-1.5 max-h-44 overflow-y-auto pr-0.5"></div>
         </div>
 
-        <div>
+        <!-- Single Mode: Wins -->
+        <div id="single-wins-wrap">
           <label for="edit-wins" class="block text-xs font-bold text-[#173B2A] mb-1">勝利数（0〜20勝）</label>
           <div class="flex items-center gap-2">
             <button id="btn-wins-minus" type="button" class="flex h-8 w-8 items-center justify-center rounded-md border border-[#C5A059] bg-white text-sm font-bold text-[#173B2A] hover:bg-[#F3ECE0]" aria-label="勝利数を減らす">−</button>
@@ -488,17 +395,21 @@
           </div>
         </div>
 
+        <!-- Batch Mode: Multi-line Horse Names -->
+        <div id="batch-names-wrap" class="hidden">
+          <div class="flex items-center justify-between mb-1">
+            <label for="batch-names" class="block text-xs font-bold text-[#173B2A]">馬名リスト（1行に1頭）</label>
+            <span id="batch-count-label" class="text-[11px] font-bold text-[#6B5324]">0頭</span>
+          </div>
+          <textarea id="batch-names" rows="5" placeholder="例：&#10;フォトコール25&#10;ブランノワール25&#10;ジョイカネラ25" class="w-full rounded-md border border-[#C5A059] bg-white px-3 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#173B2A]"></textarea>
+          <p class="mt-1 text-[10px] text-[#5C5343]">上で選んだ「世代・性別・地方所属・クラブ」でまとめて登録します（勝利数は0勝で登録）。</p>
+        </div>
+
         <div class="flex items-center justify-between pt-2 border-t border-[#C5A059]/50">
-          <button id="btn-delete-horse" type="button" class="hidden rounded-md border border-[#B93228]/50 bg-white px-3 py-1.5 text-xs font-bold text-[#B93228] hover:bg-[#B93228]/10">
-            削除
-          </button>
+          <button id="btn-delete-horse" type="button" class="hidden rounded-md border border-[#B93228]/50 bg-white px-3 py-1.5 text-xs font-bold text-[#B93228] hover:bg-[#B93228]/10">削除</button>
           <div class="ml-auto flex items-center gap-2">
-            <button id="btn-cancel-modal" type="button" class="rounded-md border border-[#B5A996] bg-white px-3 py-1.5 text-xs font-bold text-[#3F3B34] hover:bg-[#F3ECE0]">
-              キャンセル
-            </button>
-            <button type="submit" class="rounded-md bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">
-              保存
-            </button>
+            <button id="btn-cancel-modal" type="button" class="rounded-md border border-[#B5A996] bg-white px-3 py-1.5 text-xs font-bold text-[#3F3B34] hover:bg-[#F3ECE0]">キャンセル</button>
+            <button id="btn-submit-horse" type="submit" class="rounded-md bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">保存</button>
           </div>
         </div>
       </form>
@@ -511,107 +422,75 @@
       <div class="flex items-center justify-between bg-[#173B2A] px-4 py-2.5 text-[#D4B46A]">
         <h2 id="account-modal-title" class="font-serif-jp text-base font-bold">ニックネームの設定</h2>
         <button id="btn-close-account-modal" type="button" class="rounded p-1 text-white hover:bg-white/10" aria-label="閉じる">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <path d="M18 6L6 18M6 6l12 12"/>
-          </svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
-
       <form id="account-form" class="p-4 space-y-3.5">
         <div>
           <label for="edit-account-name" class="block text-xs font-bold text-[#173B2A] mb-1">ニックネーム</label>
           <input id="edit-account-name" type="text" maxlength="30" placeholder="例：たろう / @your_account" class="w-full rounded-md border border-[#C5A059] bg-white px-3 py-1.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#173B2A]">
-          <p class="mt-1 text-[11px] text-[#5C5343]">「〇〇 さんの出資馬」として一番上の専用欄に表示され、画像保存時にも反映されます（空欄で非表示）。</p>
+          <p class="mt-1 text-[11px] text-[#5C5343]">「〇〇さんの出資馬」として上部に表示されます（空欄で非表示）。</p>
         </div>
-
         <div>
           <span class="block text-xs font-bold text-[#173B2A] mb-1.5">アイコン画像（任意）</span>
           <div class="flex items-center gap-3 rounded-lg border border-[#C5A059]/70 bg-white p-2.5">
-            <div id="account-avatar-preview" class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-[#C5A059] bg-[#F4EFE2] text-[10px] font-bold text-[#8A8070]">
-              未設定
-            </div>
+            <div id="account-avatar-preview" class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-[#C5A059] bg-[#F4EFE2] text-[10px] font-bold text-[#8A8070]">未設定</div>
             <div class="flex flex-1 flex-wrap items-center gap-1.5">
               <label class="cursor-pointer rounded-md border border-[#173B2A] bg-white px-3 py-1.5 text-xs font-bold text-[#173B2A] hover:bg-[#F3ECE0] transition">
                 画像を選択
                 <input id="edit-account-avatar" type="file" accept="image/*" class="hidden">
               </label>
-              <button id="btn-clear-account-avatar" type="button" class="hidden rounded-md border border-[#B93228]/50 bg-white px-2.5 py-1.5 text-xs font-bold text-[#B93228] hover:bg-[#B93228]/10">
-                画像を解除
-              </button>
+              <button id="btn-clear-account-avatar" type="button" class="hidden rounded-md border border-[#B93228]/50 bg-white px-2.5 py-1.5 text-xs font-bold text-[#B93228] hover:bg-[#B93228]/10">画像を解除</button>
             </div>
           </div>
         </div>
-
         <div class="flex items-center justify-between pt-2 border-t border-[#C5A059]/50">
-          <button id="btn-clear-account" type="button" class="rounded-md border border-[#B93228]/50 bg-white px-3 py-1.5 text-xs font-bold text-[#B93228] hover:bg-[#B93228]/10">
-            非表示にする
-          </button>
+          <button id="btn-clear-account" type="button" class="rounded-md border border-[#B93228]/50 bg-white px-3 py-1.5 text-xs font-bold text-[#B93228] hover:bg-[#B93228]/10">非表示にする</button>
           <div class="ml-auto flex items-center gap-2">
-            <button id="btn-cancel-account-modal" type="button" class="rounded-md border border-[#B5A996] bg-white px-3 py-1.5 text-xs font-bold text-[#3F3B34] hover:bg-[#F3ECE0]">
-              キャンセル
-            </button>
-            <button type="submit" class="rounded-md bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">
-              保存
-            </button>
+            <button id="btn-cancel-account-modal" type="button" class="rounded-md border border-[#B5A996] bg-white px-3 py-1.5 text-xs font-bold text-[#3F3B34] hover:bg-[#F3ECE0]">キャンセル</button>
+            <button type="submit" class="rounded-md bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">保存</button>
           </div>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Club Settings Modal (Add Custom Clubs via Image) -->
-  <div id="icon-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="icon-modal-title">
-    <div class="w-full max-w-sm max-h-[88vh] flex flex-col rounded-xl border-2 border-[#C5A059] bg-[#FBF9F2] shadow-2xl overflow-hidden">
-      <div class="flex items-center justify-between bg-[#173B2A] px-4 py-2.5 text-[#D4B46A] shrink-0">
-        <h2 id="icon-modal-title" class="font-serif-jp text-base font-bold">クラブ設定</h2>
-        <button id="btn-close-icon-modal" type="button" class="rounded p-1 text-white hover:bg-white/10" aria-label="閉じる">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <path d="M18 6L6 18M6 6l12 12"/>
-          </svg>
+  <!-- PC-Only CSV Import / Export Modal -->
+  <div id="csv-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="csv-modal-title">
+    <div class="w-full max-w-sm rounded-xl border-2 border-[#C5A059] bg-[#FBF9F2] shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between bg-[#173B2A] px-4 py-2.5 text-[#D4B46A]">
+        <h2 id="csv-modal-title" class="font-serif-jp text-base font-bold">CSV読み込み / 書き出し（PC専用）</h2>
+        <button id="btn-close-csv-modal" type="button" class="rounded p-1 text-white hover:bg-white/10" aria-label="閉じる">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
-      <div class="p-4 space-y-3 overflow-y-auto flex-1">
-        <p class="text-xs text-[#4A453C] leading-relaxed">
-          標準24クラブは固定登録済みのため、馬の追加・編集画面から直接選択できます。ここでは24クラブ以外のクラブを勝負服画像から追加・管理できます。
-        </p>
-
-        <!-- Registered Custom Clubs List -->
-        <div id="club-settings-list" class="space-y-2">
-          <!-- Populated dynamically -->
+      <div class="p-4 space-y-4">
+        <div class="rounded-lg border border-[#C5A059]/70 bg-white p-3 space-y-2">
+          <div class="text-xs font-bold text-[#173B2A]">CSV書き出し（バックアップ）</div>
+          <p class="text-[11px] text-[#5C5343]">現在の出資馬データをExcel対応のUTF-8（BOM付き）CSVとして保存します。</p>
+          <button id="btn-csv-export" type="button" class="w-full rounded-md bg-[#D4B46A] border border-[#C5A059] py-1.5 text-xs font-bold text-[#1A1A1A] hover:bg-[#c8a556] transition">CSVをダウンロード</button>
         </div>
-
-        <!-- Add New Club Form (Image Only) -->
-        <form id="add-club-form" class="rounded-lg border border-[#C5A059] bg-[#F4EFE2]/70 p-3 space-y-2.5">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-[#173B2A]">＋ 新しいクラブを追加</span>
-            <span id="new-club-preview" class="icon-preview-box inline-flex h-9 w-9 items-center justify-center rounded bg-white border border-[#C5A059]/70"></span>
-          </div>
-
-          <div>
-            <input id="new-club-name" type="text" maxlength="20" required placeholder="クラブ名（例：〇〇クラブ）" class="w-full rounded-md border border-[#C5A059] bg-white px-2.5 py-1.5 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#173B2A]">
-          </div>
-
-          <div class="flex items-center gap-2">
-            <label class="flex-1 cursor-pointer rounded-md border border-[#173B2A] bg-white px-3 py-1.5 text-center text-xs font-bold text-[#173B2A] hover:bg-[#F3ECE0] transition">
-              勝負服の画像を選択
-              <input id="new-club-image" type="file" accept="image/*" class="hidden">
+        <div class="rounded-lg border border-[#C5A059]/70 bg-white p-3 space-y-2.5">
+          <div class="text-xs font-bold text-[#173B2A]">CSV読み込み（一括登録）</div>
+          <p class="text-[11px] text-[#5C5343] leading-relaxed">列形式：<code class="bg-[#F4EFE2] px-1 rounded">馬名,馬齢,誕生年,性別,クラブ,勝利数,地方</code>（地方列なしの旧CSVも互換読み込み可）</p>
+          <div class="flex flex-col gap-1.5 text-xs font-medium text-[#1A1A1A]">
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input type="radio" name="csv-import-mode" value="append" checked class="accent-[#173B2A]">
+              <span>現在のデータに追加</span>
+            </label>
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input type="radio" name="csv-import-mode" value="replace" class="accent-[#B93228]">
+              <span class="text-[#B93228] font-bold">現在のデータを入れ替え</span>
             </label>
           </div>
-
-          <div id="new-club-image-note" class="hidden flex items-center justify-between text-[11px] text-[#173B2A] bg-white/80 rounded px-2 py-1 border border-[#C5A059]/50">
-            <span>勝負服画像を選択済み</span>
-            <button id="btn-clear-new-club-image" type="button" class="font-bold text-[#B93228] hover:underline">解除</button>
-          </div>
-
-          <button type="submit" class="w-full rounded-md bg-[#173B2A] py-1.5 text-xs font-bold text-white hover:bg-[#0E2519] active:scale-95 transition">
-            クラブを追加する
-          </button>
-        </form>
+          <label class="block w-full cursor-pointer rounded-md bg-[#173B2A] py-1.5 text-center text-xs font-bold text-white hover:bg-[#0E2519] transition">
+            CSVファイルを選択して読み込む
+            <input id="csv-file-input" type="file" accept=".csv,text/csv" class="hidden">
+          </label>
+        </div>
       </div>
-      <div class="flex justify-end px-4 py-2.5 border-t border-[#C5A059]/50 bg-[#FBF9F2] shrink-0">
-        <button id="btn-done-icon-modal" type="button" class="rounded-md bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">
-          閉じる
-        </button>
+      <div class="flex justify-end px-4 py-2.5 border-t border-[#C5A059]/50 bg-[#FBF9F2]">
+        <button id="btn-done-csv-modal" type="button" class="rounded-md bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">閉じる</button>
       </div>
     </div>
   </div>
@@ -622,56 +501,40 @@
       <div class="flex items-center justify-between bg-[#173B2A] px-4 py-2.5 text-[#D4B46A] shrink-0">
         <h2 id="export-modal-title" class="font-serif-jp text-base font-bold">画像の保存</h2>
         <button id="btn-close-export-modal" type="button" class="rounded p-1 text-white hover:bg-white/10" aria-label="閉じる">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <path d="M18 6L6 18M6 6l12 12"/>
-          </svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
       <div class="p-4 space-y-3 overflow-y-auto flex-1">
-        <p id="export-guide-text" class="rounded-lg border border-[#C5A059]/60 bg-[#F4EFE2] px-3 py-2 text-xs text-[#173B2A] leading-relaxed">
-          📱 <strong>スマホでの保存方法：</strong><br>
-          下の画像を<strong>長押し →「写真に保存」</strong>（または「画像をダウンロード」）を選んでください。
-        </p>
+        <p id="export-guide-text" class="rounded-lg border border-[#C5A059]/60 bg-[#F4EFE2] px-3 py-2 text-xs text-[#173B2A] leading-relaxed"></p>
         <div class="flex justify-center rounded-lg border border-[#C5A059]/50 bg-[#EFECE4] p-2">
-          <img id="export-preview-img" src="" alt="出資馬 世代別ポートフォリオ" class="max-w-full h-auto rounded shadow">
+          <img id="export-preview-img" src="" alt="出資馬ポートフォリオ" class="max-w-full h-auto rounded shadow">
         </div>
         <div class="flex flex-wrap items-center justify-center gap-2">
-          <button id="btn-share-png" type="button" class="hidden rounded-md bg-[#173B2A] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">
-            共有 / 写真に保存
-          </button>
-          <button id="btn-open-tab" type="button" class="rounded-md border border-[#173B2A] bg-white px-3.5 py-1.5 text-xs font-bold text-[#173B2A] hover:bg-[#F3ECE0]">
-            別タブで開く
-          </button>
-          <button id="btn-download-png" type="button" class="rounded-md bg-[#D4B46A] border border-[#C5A059] px-3.5 py-1.5 text-xs font-bold text-[#1A1A1A] hover:bg-[#c8a556]">
-            画像をダウンロード
-          </button>
+          <button id="btn-share-png" type="button" class="hidden rounded-md bg-[#173B2A] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">共有 / 写真に保存</button>
+          <button id="btn-open-tab" type="button" class="rounded-md border border-[#173B2A] bg-white px-3.5 py-1.5 text-xs font-bold text-[#173B2A] hover:bg-[#F3ECE0]">別タブで開く</button>
+          <button id="btn-download-png" type="button" class="rounded-md bg-[#D4B46A] border border-[#C5A059] px-3.5 py-1.5 text-xs font-bold text-[#1A1A1A] hover:bg-[#c8a556]">画像をダウンロード</button>
         </div>
       </div>
       <div class="flex justify-end px-4 py-2.5 border-t border-[#C5A059]/50 bg-[#FBF9F2] shrink-0">
-        <button id="btn-done-export-modal" type="button" class="rounded-md bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">
-          閉じる
-        </button>
+        <button id="btn-done-export-modal" type="button" class="rounded-md bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#0E2519]">閉じる</button>
       </div>
     </div>
   </div>
 
   <!-- Toast Notification -->
-  <div id="toast" class="pointer-events-none fixed bottom-4 left-1/2 -translate-x-1/2 rounded-full bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-[#FBF9F2] shadow-lg opacity-0 translate-y-2 z-50">
-    保存しました
-  </div>
+  <div id="toast" class="pointer-events-none fixed bottom-4 left-1/2 -translate-x-1/2 rounded-full bg-[#173B2A] px-4 py-1.5 text-xs font-bold text-[#FBF9F2] shadow-lg opacity-0 translate-y-2 z-50">保存しました</div>
 
   <script>
     (function () {
       'use strict';
 
-      // 共有用・独立ストレージキー（未入力状態からスタート）
+      // Shared (Empty) Version LocalStorage Keys (Completely isolated from personal version)
       const STORAGE_KEY = 'racehorse_portfolio_shared_empty_v1';
-      const ICON_STORAGE_KEY = 'racehorse_portfolio_icons_shared_v1';
       const ACCOUNT_STORAGE_KEY = 'racehorse_portfolio_account_shared_v1';
       const ACCOUNT_AVATAR_STORAGE_KEY = 'racehorse_portfolio_avatar_shared_v1';
-      const CLUBS_STORAGE_KEY = 'racehorse_portfolio_clubs_shared_v1';
+      const VIEW_MODE_STORAGE_KEY = 'racehorse_portfolio_view_shared_v1';
 
-      // All 24 Fixed Standard Clubs in Exact Requested Order
+      // All 24 Fixed Standard Clubs in Exact Order
       const DEFAULT_CLUBS = [
         { id: 'sunday',    name: 'サンデーTC' },
         { id: 'silk',      name: 'シルクHC' },
@@ -699,709 +562,253 @@
         { id: 'blooming',  name: 'Blooming' }
       ];
 
-      const DEFAULT_CLUB_IDS = DEFAULT_CLUBS.map(function (c) { return c.id; });
-
-      const STANDARD_CLUB_MATCHERS = [
-        { id: 'sunday',    keywords: ['サンデー'] },
-        { id: 'silk',      keywords: ['シルク'] },
-        { id: 'carrot',    keywords: ['キャロット'] },
-        { id: 'shadai',    keywords: ['社台'] },
-        { id: 'normandy',  keywords: ['ノルマンディー'] },
-        { id: 'tokyo',     keywords: ['東京', '東サラ'] },
-        { id: 'win',       keywords: ['ウイン'] },
-        { id: 'ruffian',   keywords: ['ラフィアン'] },
-        { id: 'g1',        keywords: ['G1', 'Ｇ１', 'ジーワン'] },
-        { id: 'load',      keywords: ['ロード'] },
-        { id: 'hiroo',     keywords: ['広尾'] },
-        { id: 'union',     keywords: ['ユニオン'] },
-        { id: 'green',     keywords: ['グリーン'] },
-        { id: 'lion',      keywords: ['ライオン'] },
-        { id: 'turfight',  keywords: ['ターファイト'] },
-        { id: 'dmm',       keywords: ['DMM', 'ＤＭＭ'] },
-        { id: 'taiki',     keywords: ['大樹'] },
-        { id: 'laurel',    keywords: ['ローレル'] },
-        { id: 'waraukado', keywords: ['ワラウカド'] },
-        { id: 'ygg',       keywords: ['YGG', 'ＹＧＧ'] },
-        { id: 'yushun',    keywords: ['友駿'] },
-        { id: 'kyoto',     keywords: ['京都'] },
-        { id: 'insel',     keywords: ['インゼル'] },
-        { id: 'blooming',  keywords: ['Blooming', 'ブルーミング'] }
+      const CLUB_MATCHERS = [
+        { id: 'sunday', k: ['サンデー'] }, { id: 'silk', k: ['シルク'] }, { id: 'carrot', k: ['キャロット'] },
+        { id: 'shadai', k: ['社台'] }, { id: 'normandy', k: ['ノルマンディー'] }, { id: 'tokyo', k: ['東京', '東サラ'] },
+        { id: 'win', k: ['ウイン'] }, { id: 'ruffian', k: ['ラフィアン'] }, { id: 'g1', k: ['G1', 'Ｇ１', 'ジーワン'] },
+        { id: 'load', k: ['ロード', 'lord'] }, { id: 'hiroo', k: ['広尾'] }, { id: 'union', k: ['ユニオン'] },
+        { id: 'green', k: ['グリーン'] }, { id: 'lion', k: ['ライオン'] }, { id: 'turfight', k: ['ターファイト'] },
+        { id: 'dmm', k: ['DMM', 'ＤＭＭ'] }, { id: 'taiki', k: ['大樹'] }, { id: 'laurel', k: ['ローレル'] },
+        { id: 'waraukado', k: ['ワラウカド'] }, { id: 'ygg', k: ['YGG', 'ＹＧＧ'] }, { id: 'yushun', k: ['友駿'] },
+        { id: 'kyoto', k: ['京都'] }, { id: 'insel', k: ['インゼル'] }, { id: 'blooming', k: ['Blooming', 'ブルーミング'] }
       ];
 
-      function matchStandardClubId(name) {
-        if (!name) return null;
-        for (let i = 0; i < STANDARD_CLUB_MATCHERS.length; i++) {
-          const m = STANDARD_CLUB_MATCHERS[i];
-          for (let j = 0; j < m.keywords.length; j++) {
-            if (name.indexOf(m.keywords[j]) !== -1) return m.id;
-          }
-        }
-        return null;
-      }
-
-      // Helper: 5-point star polygon
-      function makeStarPath(cx, cy, r, fill) {
+      function makeStar(cx, cy, r, fill) {
         const pts = [];
         for (let i = 0; i < 10; i++) {
           const rad = (i * 36 - 90) * Math.PI / 180;
-          const dist = i % 2 === 0 ? r : r * 0.42;
-          pts.push((cx + dist * Math.cos(rad)).toFixed(1) + ',' + (cy + dist * Math.sin(rad)).toFixed(1));
+          const d = i % 2 === 0 ? r : r * 0.42;
+          pts.push((cx + d * Math.cos(rad)).toFixed(1) + ',' + (cy + d * Math.sin(rad)).toFixed(1));
         }
-        return '<polygon points="' + pts.join(' ') + '" fill="' + (fill || '#FFFFFF') + '"/>';
+        return '<polygon points="' + pts.join(' ') + '" fill="' + (fill || '#FFF') + '"/>';
       }
 
-      // Unified crisp JRA jockey silks generator (64x50 viewBox)
-      function makeSilkDataUri(cfg) {
-        const torsoPath = 'M16 12 Q24 8 27 5 L37 5 Q40 8 48 12 L45 26 L45 46 L19 46 L19 26 Z';
-        const leftSleeve = 'M16 12 Q7 20 5 35 L5 46 L11 46 L13 33 Q15 26 19 24 Z';
-        const rightSleeve = 'M48 12 Q57 20 59 35 L59 46 L53 46 L51 33 Q49 26 45 24 Z';
-        const collarPath = 'M27 5 Q32 9 37 5 L35 2 L29 2 Z';
-        const uid = cfg.id;
-        const buttons = cfg.noButtons ? '' :
-          '<circle cx="32" cy="11.5" r="1.15" fill="' + (cfg.btnColor || '#333') + '"/>' +
-          '<circle cx="32" cy="15.5" r="1.15" fill="' + (cfg.btnColor || '#333') + '"/>';
+      const P_BAND1 = function (c) { return '<rect x="3" y="21.5" width="18" height="8.5" fill="' + c + '"/>'; };
+      const P_BAND1_R = function (c) { return '<rect x="43" y="21.5" width="18" height="8.5" fill="' + c + '"/>'; };
+      const P_VSTRIPE_L = function (c) { return '<path d="M13 11 Q7 23 7 47" fill="none" stroke="' + c + '" stroke-width="2.5"/><path d="M17.5 14 Q11.5 25 11 47" fill="none" stroke="' + c + '" stroke-width="2.3"/>'; };
+      const P_VSTRIPE_R = function (c) { return '<path d="M51 11 Q57 23 57 47" fill="none" stroke="' + c + '" stroke-width="2.5"/><path d="M46.5 14 Q52.5 25 53 47" fill="none" stroke="' + c + '" stroke-width="2.3"/>'; };
+      const P_STARS5 = function (c) { return makeStar(24.5,18,4.4,c)+makeStar(39.5,18,4.4,c)+makeStar(32,27.5,4.5,c)+makeStar(24.5,37.5,4.4,c)+makeStar(39.5,37.5,4.4,c); };
+      const P_DOTS6 = function (c) { return '<circle cx="25" cy="17.5" r="3.9" fill="'+c+'"/><circle cx="39" cy="17.5" r="3.9" fill="'+c+'"/><circle cx="25" cy="28" r="3.9" fill="'+c+'"/><circle cx="39" cy="28" r="3.9" fill="'+c+'"/><circle cx="25" cy="38.5" r="3.9" fill="'+c+'"/><circle cx="39" cy="38.5" r="3.9" fill="'+c+'"/>'; };
+      const P_V3 = function (c) { return '<rect x="21" y="4" width="4.4" height="44" fill="'+c+'"/><rect x="29.8" y="4" width="4.4" height="44" fill="'+c+'"/><rect x="38.6" y="4" width="4.4" height="44" fill="'+c+'"/>'; };
+      const P_ZIG2 = function (c) { return '<polygon points="15,24 20,19 26,24 32,19 38,24 44,19 49,24 49,30 44,25 38,30 32,25 26,30 20,25 15,30" fill="'+c+'"/><polygon points="15,34.5 20,29.5 26,34.5 32,29.5 38,34.5 44,29.5 49,34.5 49,40.5 44,35.5 38,40.5 32,35.5 26,40.5 20,35.5 15,40.5" fill="'+c+'"/>'; };
+      const P_SAW = function (c) { return '<polygon points="15,24 18.5,14 23,23 27.5,14 32,23 36.5,14 41,23 45.5,14 49,24 49,47 15,47" fill="'+c+'"/>'; };
+      const P_H3 = function (x, w, c) { return '<rect x="'+x+'" y="18" width="'+w+'" height="4.8" fill="'+c+'"/><rect x="'+x+'" y="26.5" width="'+w+'" height="4.8" fill="'+c+'"/><rect x="'+x+'" y="35" width="'+w+'" height="4.8" fill="'+c+'"/>'; };
 
+      function makeSilk(cfg) {
+        const torso = 'M16 12 Q24 8 27 5 L37 5 Q40 8 48 12 L45 26 L45 46 L19 46 L19 26 Z';
+        const lSlv = 'M16 12 Q7 20 5 35 L5 46 L11 46 L13 33 Q15 26 19 24 Z';
+        const rSlv = 'M48 12 Q57 20 59 35 L59 46 L53 46 L51 33 Q49 26 45 24 Z';
+        const collar = 'M27 5 Q32 9 37 5 L35 2 L29 2 Z';
+        const u = cfg.id;
+        const btns = cfg.noBtn ? '' : '<circle cx="32" cy="11.5" r="1.15" fill="' + (cfg.btn || '#333') + '"/><circle cx="32" cy="15.5" r="1.15" fill="' + (cfg.btn || '#333') + '"/>';
         const svg =
           '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="50" viewBox="0 0 64 50">' +
-            '<defs>' +
-              '<clipPath id="t_' + uid + '"><path d="' + torsoPath + '"/></clipPath>' +
-              '<clipPath id="sl_' + uid + '"><path d="' + leftSleeve + '"/></clipPath>' +
-              '<clipPath id="sr_' + uid + '"><path d="' + rightSleeve + '"/></clipPath>' +
-            '</defs>' +
-            '<path d="' + leftSleeve + '" fill="' + cfg.sleeveBg + '" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/>' +
-            '<g clip-path="url(#sl_' + uid + ')">' + (cfg.leftSleevePattern || '') + '</g>' +
-            '<path d="' + leftSleeve + '" fill="none" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/>' +
-            '<path d="' + rightSleeve + '" fill="' + cfg.sleeveBg + '" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/>' +
-            '<g clip-path="url(#sr_' + uid + ')">' + (cfg.rightSleevePattern || '') + '</g>' +
-            '<path d="' + rightSleeve + '" fill="none" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/>' +
-            '<path d="' + torsoPath + '" fill="' + cfg.torsoBg + '" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/>' +
-            '<g clip-path="url(#t_' + uid + ')">' + (cfg.torsoPattern || '') + '</g>' +
-            '<path d="' + torsoPath + '" fill="none" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/>' +
-            '<path d="' + collarPath + '" fill="' + (cfg.collarBg || cfg.torsoBg) + '" stroke="#222" stroke-width="1.2" stroke-linejoin="round"/>' +
-            buttons +
+            '<defs><clipPath id="t_' + u + '"><path d="' + torso + '"/></clipPath><clipPath id="l_' + u + '"><path d="' + lSlv + '"/></clipPath><clipPath id="r_' + u + '"><path d="' + rSlv + '"/></clipPath></defs>' +
+            '<path d="' + lSlv + '" fill="' + cfg.s + '" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><g clip-path="url(#l_' + u + ')">' + (cfg.lp || '') + '</g><path d="' + lSlv + '" fill="none" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/>' +
+            '<path d="' + rSlv + '" fill="' + cfg.s + '" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><g clip-path="url(#r_' + u + ')">' + (cfg.rp || '') + '</g><path d="' + rSlv + '" fill="none" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/>' +
+            '<path d="' + torso + '" fill="' + cfg.t + '" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><g clip-path="url(#t_' + u + ')">' + (cfg.tp || '') + '</g><path d="' + torso + '" fill="none" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/>' +
+            '<path d="' + collar + '" fill="' + (cfg.c || cfg.t) + '" stroke="#222" stroke-width="1.2" stroke-linejoin="round"/>' + btns +
           '</svg>';
         return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
       }
 
-      // All 24 Standard Club Silks
       const BUILTIN_SILKS = {
-        sunday: makeSilkDataUri({
-          id: 'sunday',
-          torsoBg: '#0C0C0C',
-          sleeveBg: '#0C0C0C',
-          noButtons: true,
-          torsoPattern:
-            '<line x1="16" y1="6" x2="48" y2="47" stroke="#FF0000" stroke-width="7.5"/>' +
-            '<line x1="48" y1="6" x2="16" y2="47" stroke="#FF0000" stroke-width="7.5"/>',
-          leftSleevePattern:
-            '<path d="M13 11 Q7 23 7 47" fill="none" stroke="#FFF000" stroke-width="2.5"/>' +
-            '<path d="M17.5 14 Q11.5 25 11 47" fill="none" stroke="#FFF000" stroke-width="2.3"/>',
-          rightSleevePattern:
-            '<path d="M51 11 Q57 23 57 47" fill="none" stroke="#FFF000" stroke-width="2.5"/>' +
-            '<path d="M46.5 14 Q52.5 25 53 47" fill="none" stroke="#FFF000" stroke-width="2.3"/>'
-        }),
-        silk: makeSilkDataUri({
-          id: 'silk',
-          torsoBg: '#38CCFF',
-          sleeveBg: '#38CCFF',
-          torsoPattern:
-            '<circle cx="25" cy="17.5" r="3.9" fill="#FF0000"/>' +
-            '<circle cx="39" cy="17.5" r="3.9" fill="#FF0000"/>' +
-            '<circle cx="25" cy="28" r="3.9" fill="#FF0000"/>' +
-            '<circle cx="39" cy="28" r="3.9" fill="#FF0000"/>' +
-            '<circle cx="25" cy="38.5" r="3.9" fill="#FF0000"/>' +
-            '<circle cx="39" cy="38.5" r="3.9" fill="#FF0000"/>',
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#FF0000"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#FF0000"/>'
-        }),
-        carrot: makeSilkDataUri({
-          id: 'carrot',
-          torsoBg: '#00B642',
-          sleeveBg: '#FFFFFF',
-          torsoPattern:
-            '<rect x="15" y="19" width="34" height="6.2" fill="#FFFFFF"/>' +
-            '<rect x="15" y="30.5" width="34" height="6.2" fill="#FFFFFF"/>',
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#FF0000"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#FF0000"/>'
-        }),
-        shadai: makeSilkDataUri({
-          id: 'shadai',
-          torsoBg: '#FFF000',
-          sleeveBg: '#FFF000',
-          noButtons: true,
-          torsoPattern:
-            '<rect x="21" y="4" width="4.4" height="44" fill="#0C0C0C"/>' +
-            '<rect x="29.8" y="4" width="4.4" height="44" fill="#0C0C0C"/>' +
-            '<rect x="38.6" y="4" width="4.4" height="44" fill="#0C0C0C"/>',
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#0038FF"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#0038FF"/>'
-        }),
-        normandy: makeSilkDataUri({
-          id: 'normandy',
-          torsoBg: '#38CCFF',
-          sleeveBg: '#38CCFF',
-          torsoPattern:
-            '<polygon points="15,24 20,19 26,24 32,19 38,24 44,19 49,24 49,30 44,25 38,30 32,25 26,30 20,25 15,30" fill="#FFFFFF"/>' +
-            '<polygon points="15,34.5 20,29.5 26,34.5 32,29.5 38,34.5 44,29.5 49,34.5 49,40.5 44,35.5 38,40.5 32,35.5 26,40.5 20,35.5 15,40.5" fill="#FFFFFF"/>',
-          leftSleevePattern:
-            '<path d="M13 11 Q7 23 7 47" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>' +
-            '<path d="M17.5 14 Q11.5 25 11 47" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>',
-          rightSleevePattern:
-            '<path d="M51 11 Q57 23 57 47" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>' +
-            '<path d="M46.5 14 Q52.5 25 53 47" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>'
-        }),
-        tokyo: makeSilkDataUri({
-          id: 'tokyo',
-          torsoBg: '#FF0000',
-          sleeveBg: '#FF0000',
-          torsoPattern:
-            makeStarPath(24.5, 18, 4.4) +
-            makeStarPath(39.5, 18, 4.4) +
-            makeStarPath(32, 27.5, 4.5) +
-            makeStarPath(24.5, 37.5, 4.4) +
-            makeStarPath(39.5, 37.5, 4.4),
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#FFFFFF"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#FFFFFF"/>'
-        }),
-        win: makeSilkDataUri({
-          id: 'win',
-          torsoBg: '#FF0000',
-          sleeveBg: '#FFFFFF',
-          noButtons: true,
-          torsoPattern:
-            '<rect x="21" y="4" width="4.4" height="44" fill="#0C0C0C"/>' +
-            '<rect x="29.8" y="4" width="4.4" height="44" fill="#0C0C0C"/>' +
-            '<rect x="38.6" y="4" width="4.4" height="44" fill="#0C0C0C"/>',
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#FF0000"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#FF0000"/>'
-        }),
-        ruffian: makeSilkDataUri({
-          id: 'ruffian',
-          torsoBg: '#FF0000',
-          sleeveBg: '#00B642',
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#FF0000"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#FF0000"/>'
-        }),
-        g1: makeSilkDataUri({
-          id: 'g1',
-          torsoBg: '#0C0C0C',
-          sleeveBg: '#0C0C0C',
-          noButtons: true,
-          torsoPattern: '<line x1="16" y1="6" x2="48" y2="47" stroke="#FF0000" stroke-width="8"/>',
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#FF0000"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#FF0000"/>'
-        }),
-        load: makeSilkDataUri({
-          id: 'load',
-          torsoBg: '#FFFFFF',
-          sleeveBg: '#0038FF',
-          torsoPattern: '<rect x="15" y="21.5" width="34" height="8.8" fill="#0038FF"/>'
-        }),
-        hiroo: makeSilkDataUri({
-          id: 'hiroo',
-          torsoBg: '#0038FF',
-          sleeveBg: '#0038FF',
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#00B642"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#00B642"/>'
-        }),
-        union: makeSilkDataUri({
-          id: 'union',
-          torsoBg: '#00B642',
-          sleeveBg: '#FF0000',
-          torsoPattern: '<line x1="16" y1="6" x2="48" y2="47" stroke="#FF0000" stroke-width="7.8"/>',
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#FFFFFF"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#FFFFFF"/>'
-        }),
-        green: makeSilkDataUri({
-          id: 'green',
-          torsoBg: '#00B642',
-          sleeveBg: '#00B642',
-          torsoPattern:
-            '<rect x="15" y="18" width="34" height="4.8" fill="#0C0C0C"/>' +
-            '<rect x="15" y="26.5" width="34" height="4.8" fill="#0C0C0C"/>' +
-            '<rect x="15" y="35" width="34" height="4.8" fill="#0C0C0C"/>',
-          leftSleevePattern:
-            '<rect x="3" y="18" width="18" height="4.8" fill="#0C0C0C"/>' +
-            '<rect x="3" y="26.5" width="18" height="4.8" fill="#0C0C0C"/>' +
-            '<rect x="3" y="35" width="18" height="4.8" fill="#0C0C0C"/>',
-          rightSleevePattern:
-            '<rect x="43" y="18" width="18" height="4.8" fill="#0C0C0C"/>' +
-            '<rect x="43" y="26.5" width="18" height="4.8" fill="#0C0C0C"/>' +
-            '<rect x="43" y="35" width="18" height="4.8" fill="#0C0C0C"/>'
-        }),
-        lion: makeSilkDataUri({
-          id: 'lion',
-          torsoBg: '#FFF000',
-          sleeveBg: '#FFFFFF',
-          torsoPattern:
-            '<polygon points="15,24 20,19 26,24 32,19 38,24 44,19 49,24 49,30 44,25 38,30 32,25 26,30 20,25 15,30" fill="#0C0C0C"/>' +
-            '<polygon points="15,34.5 20,29.5 26,34.5 32,29.5 38,34.5 44,29.5 49,34.5 49,40.5 44,35.5 38,40.5 32,35.5 26,40.5 20,35.5 15,40.5" fill="#0C0C0C"/>',
-          leftSleevePattern: '<rect x="3" y="21.5" width="18" height="8.5" fill="#FF0000"/>',
-          rightSleevePattern: '<rect x="43" y="21.5" width="18" height="8.5" fill="#FF0000"/>'
-        }),
-        turfight: makeSilkDataUri({
-          id: 'turfight',
-          torsoBg: '#0C0C0C',
-          sleeveBg: '#FF6BFF',
-          collarBg: '#0C0C0C',
-          btnColor: '#8B008B',
-          torsoPattern:
-            '<rect x="21" y="4" width="4.5" height="44" fill="#FF6BFF"/>' +
-            '<rect x="29.8" y="4" width="4.5" height="44" fill="#FF6BFF"/>' +
-            '<rect x="38.5" y="4" width="4.5" height="44" fill="#FF6BFF"/>' +
-            '<rect x="14" y="11" width="36" height="4.8" fill="#FF6BFF"/>' +
-            '<rect x="14" y="23" width="36" height="4.8" fill="#FF6BFF"/>' +
-            '<rect x="14" y="35" width="36" height="4.8" fill="#FF6BFF"/>'
-        }),
-        dmm: makeSilkDataUri({
-          id: 'dmm',
-          torsoBg: '#0C0C0C',
-          sleeveBg: '#0C0C0C',
-          noButtons: true,
-          torsoPattern:
-            '<polygon points="15,17 24.5,25 32,17.5 39.5,25 49,17 49,27 39.5,34.5 32,27.5 24.5,34.5 15,27" fill="#00C848"/>',
-          leftSleevePattern:
-            '<polygon points="3,27 8,18 12,24 18,17 20,24 11,35 7,28 3,34" fill="#00C848"/>',
-          rightSleevePattern:
-            '<polygon points="61,27 56,18 52,24 46,17 44,24 53,35 57,28 61,34" fill="#00C848"/>'
-        }),
-        taiki: makeSilkDataUri({
-          id: 'taiki',
-          torsoBg: '#00B642',
-          sleeveBg: '#00B642',
-          torsoPattern:
-            makeStarPath(24.5, 18, 4.4) +
-            makeStarPath(39.5, 18, 4.4) +
-            makeStarPath(32, 27.5, 4.5) +
-            makeStarPath(24.5, 37.5, 4.4) +
-            makeStarPath(39.5, 37.5, 4.4),
-          leftSleevePattern:
-            '<path d="M13 11 Q7 23 7 47" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>' +
-            '<path d="M17.5 14 Q11.5 25 11 47" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>',
-          rightSleevePattern:
-            '<path d="M51 11 Q57 23 57 47" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>' +
-            '<path d="M46.5 14 Q52.5 25 53 47" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>'
-        }),
-        laurel: makeSilkDataUri({
-          id: 'laurel',
-          torsoBg: '#AD003B',
-          sleeveBg: '#AD003B',
-          torsoPattern:
-            '<circle cx="25" cy="17.5" r="3.9" fill="#FFFFFF"/>' +
-            '<circle cx="39" cy="17.5" r="3.9" fill="#FFFFFF"/>' +
-            '<circle cx="25" cy="28" r="3.9" fill="#FFFFFF"/>' +
-            '<circle cx="39" cy="28" r="3.9" fill="#FFFFFF"/>' +
-            '<circle cx="25" cy="38.5" r="3.9" fill="#FFFFFF"/>' +
-            '<circle cx="39" cy="38.5" r="3.9" fill="#FFFFFF"/>',
-          leftSleevePattern:
-            '<circle cx="10.5" cy="18" r="3.3" fill="#FFFFFF"/>' +
-            '<circle cx="11.5" cy="28.5" r="3.3" fill="#FFFFFF"/>' +
-            '<circle cx="7" cy="38.5" r="3.3" fill="#FFFFFF"/>',
-          rightSleevePattern:
-            '<circle cx="53.5" cy="18" r="3.3" fill="#FFFFFF"/>' +
-            '<circle cx="52.5" cy="28.5" r="3.3" fill="#FFFFFF"/>' +
-            '<circle cx="57" cy="38.5" r="3.3" fill="#FFFFFF"/>'
-        }),
-        waraukado: makeSilkDataUri({
-          id: 'waraukado',
-          torsoBg: '#FF0000',
-          sleeveBg: '#FF0000',
-          torsoPattern: '<rect x="15" y="21.5" width="34" height="8.8" fill="#D2D2D2"/>'
-        }),
-        ygg: makeSilkDataUri({
-          id: 'ygg',
-          torsoBg: '#0C0C0C',
-          sleeveBg: '#FFFFFF',
-          collarBg: '#FF0000',
-          noButtons: true,
-          torsoPattern:
-            '<polygon points="15,24 18.5,14 23,23 27.5,14 32,23 36.5,14 41,23 45.5,14 49,24 49,47 15,47" fill="#FF0000"/>',
-          leftSleevePattern:
-            '<rect x="3" y="10" width="18" height="6" fill="#0C0C0C"/>' +
-            '<rect x="3" y="19" width="18" height="5.2" fill="#0C0C0C"/>' +
-            '<rect x="3" y="29" width="18" height="5.2" fill="#0C0C0C"/>',
-          rightSleevePattern:
-            '<rect x="43" y="10" width="18" height="6" fill="#0C0C0C"/>' +
-            '<rect x="43" y="19" width="18" height="5.2" fill="#0C0C0C"/>' +
-            '<rect x="43" y="29" width="18" height="5.2" fill="#0C0C0C"/>'
-        }),
-        yushun: makeSilkDataUri({
-          id: 'yushun',
-          torsoBg: '#0038FF',
-          sleeveBg: '#FF0000',
-          torsoPattern:
-            '<rect x="15" y="18" width="34" height="5" fill="#FFFFFF"/>' +
-            '<rect x="15" y="26.5" width="34" height="5" fill="#FFFFFF"/>' +
-            '<rect x="15" y="35" width="34" height="5" fill="#FFFFFF"/>',
-          leftSleevePattern:
-            '<rect x="3" y="18" width="18" height="5" fill="#FFFFFF"/>' +
-            '<rect x="3" y="26.5" width="18" height="5" fill="#FFFFFF"/>' +
-            '<rect x="3" y="35" width="18" height="5" fill="#FFFFFF"/>',
-          rightSleevePattern:
-            '<rect x="43" y="18" width="18" height="5" fill="#FFFFFF"/>' +
-            '<rect x="43" y="26.5" width="18" height="5" fill="#FFFFFF"/>' +
-            '<rect x="43" y="35" width="18" height="5" fill="#FFFFFF"/>'
-        }),
-        kyoto: makeSilkDataUri({
-          id: 'kyoto',
-          torsoBg: '#FFF000',
-          sleeveBg: '#FFF000',
-          torsoPattern:
-            '<line x1="16" y1="6" x2="48" y2="47" stroke="#0038FF" stroke-width="7.5"/>' +
-            '<line x1="48" y1="6" x2="16" y2="47" stroke="#0038FF" stroke-width="7.5"/>',
-          leftSleevePattern:
-            '<path d="M13 11 Q7 23 7 47" fill="none" stroke="#0038FF" stroke-width="2.5"/>' +
-            '<path d="M17.5 14 Q11.5 25 11 47" fill="none" stroke="#0038FF" stroke-width="2.3"/>',
-          rightSleevePattern:
-            '<path d="M51 11 Q57 23 57 47" fill="none" stroke="#0038FF" stroke-width="2.5"/>' +
-            '<path d="M46.5 14 Q52.5 25 53 47" fill="none" stroke="#0038FF" stroke-width="2.3"/>'
-        }),
-        insel: makeSilkDataUri({
-          id: 'insel',
-          torsoBg: '#FFFFFF',
-          sleeveBg: '#FFFFFF',
-          torsoPattern:
-            '<rect x="19" y="8" width="6.5" height="7" fill="#CCCCCC"/>' +
-            '<rect x="32" y="8" width="6.5" height="7" fill="#CCCCCC"/>' +
-            '<rect x="25.5" y="15" width="6.5" height="7" fill="#CCCCCC"/>' +
-            '<rect x="38.5" y="15" width="6.5" height="7" fill="#CCCCCC"/>' +
-            '<rect x="19" y="22" width="6.5" height="7" fill="#CCCCCC"/>' +
-            '<rect x="32" y="22" width="6.5" height="7" fill="#CCCCCC"/>' +
-            '<rect x="25.5" y="29" width="6.5" height="7" fill="#CCCCCC"/>' +
-            '<rect x="38.5" y="29" width="6.5" height="7" fill="#CCCCCC"/>' +
-            '<rect x="19" y="36" width="6.5" height="7" fill="#CCCCCC"/>' +
-            '<rect x="32" y="36" width="6.5" height="7" fill="#CCCCCC"/>',
-          leftSleevePattern:
-            '<rect x="7" y="15" width="6" height="7" fill="#CCCCCC"/>' +
-            '<rect x="13" y="22" width="6" height="7" fill="#CCCCCC"/>' +
-            '<rect x="7" y="29" width="6" height="7" fill="#CCCCCC"/>' +
-            '<rect x="13" y="36" width="6" height="7" fill="#CCCCCC"/>',
-          rightSleevePattern:
-            '<rect x="51" y="15" width="6" height="7" fill="#CCCCCC"/>' +
-            '<rect x="45" y="22" width="6" height="7" fill="#CCCCCC"/>' +
-            '<rect x="51" y="29" width="6" height="7" fill="#CCCCCC"/>' +
-            '<rect x="45" y="36" width="6" height="7" fill="#CCCCCC"/>'
-        }),
-        blooming: makeSilkDataUri({
-          id: 'blooming',
-          torsoBg: '#FFFFFF',
-          sleeveBg: '#FFFFFF',
-          noButtons: true,
-          torsoPattern:
-            '<polygon points="15,24 18.5,14 23,23 27.5,14 32,23 36.5,14 41,23 45.5,14 49,24 49,47 15,47" fill="#FF0000"/>',
-          leftSleevePattern:
-            '<rect x="3" y="21" width="18" height="5" fill="#FF0000"/>' +
-            '<rect x="3" y="29" width="18" height="5" fill="#FF0000"/>',
-          rightSleevePattern:
-            '<rect x="43" y="21" width="18" height="5" fill="#FF0000"/>' +
-            '<rect x="43" y="29" width="18" height="5" fill="#FF0000"/>'
-        })
+        sunday: makeSilk({ id: 'sunday', t: '#0C0C0C', s: '#0C0C0C', noBtn: true, tp: '<line x1="16" y1="6" x2="48" y2="47" stroke="#FF0000" stroke-width="7.5"/><line x1="48" y1="6" x2="16" y2="47" stroke="#FF0000" stroke-width="7.5"/>', lp: P_VSTRIPE_L('#FFF000'), rp: P_VSTRIPE_R('#FFF000') }),
+        silk: makeSilk({ id: 'silk', t: '#38CCFF', s: '#38CCFF', tp: P_DOTS6('#FF0000'), lp: P_BAND1('#FF0000'), rp: P_BAND1_R('#FF0000') }),
+        carrot: makeSilk({ id: 'carrot', t: '#00B642', s: '#FFF', tp: '<rect x="15" y="19" width="34" height="6.2" fill="#FFF"/><rect x="15" y="30.5" width="34" height="6.2" fill="#FFF"/>', lp: P_BAND1('#FF0000'), rp: P_BAND1_R('#FF0000') }),
+        shadai: makeSilk({ id: 'shadai', t: '#FFF000', s: '#FFF000', noBtn: true, tp: P_V3('#0C0C0C'), lp: P_BAND1('#0038FF'), rp: P_BAND1_R('#0038FF') }),
+        normandy: makeSilk({ id: 'normandy', t: '#38CCFF', s: '#38CCFF', tp: P_ZIG2('#FFF'), lp: P_VSTRIPE_L('#FFF'), rp: P_VSTRIPE_R('#FFF') }),
+        tokyo: makeSilk({ id: 'tokyo', t: '#FF0000', s: '#FF0000', tp: P_STARS5('#FFF'), lp: P_BAND1('#FFF'), rp: P_BAND1_R('#FFF') }),
+        win: makeSilk({ id: 'win', t: '#FF0000', s: '#FFF', noBtn: true, tp: P_V3('#0C0C0C'), lp: P_BAND1('#FF0000'), rp: P_BAND1_R('#FF0000') }),
+        ruffian: makeSilk({ id: 'ruffian', t: '#FF0000', s: '#00B642', lp: P_BAND1('#FF0000'), rp: P_BAND1_R('#FF0000') }),
+        g1: makeSilk({ id: 'g1', t: '#0C0C0C', s: '#0C0C0C', noBtn: true, tp: '<line x1="16" y1="6" x2="48" y2="47" stroke="#FF0000" stroke-width="8"/>', lp: P_BAND1('#FF0000'), rp: P_BAND1_R('#FF0000') }),
+        load: makeSilk({ id: 'load', t: '#FFF', s: '#0038FF', tp: '<rect x="15" y="21.5" width="34" height="8.8" fill="#0038FF"/>' }),
+        hiroo: makeSilk({ id: 'hiroo', t: '#0038FF', s: '#0038FF', lp: P_BAND1('#00B642'), rp: P_BAND1_R('#00B642') }),
+        union: makeSilk({ id: 'union', t: '#00B642', s: '#FF0000', tp: '<line x1="16" y1="6" x2="48" y2="47" stroke="#FF0000" stroke-width="7.8"/>', lp: P_BAND1('#FFF'), rp: P_BAND1_R('#FFF') }),
+        green: makeSilk({ id: 'green', t: '#00B642', s: '#00B642', tp: P_H3(15,34,'#0C0C0C'), lp: P_H3(3,18,'#0C0C0C'), rp: P_H3(43,18,'#0C0C0C') }),
+        lion: makeSilk({ id: 'lion', t: '#FFF000', s: '#FFF', tp: P_ZIG2('#0C0C0C'), lp: P_BAND1('#FF0000'), rp: P_BAND1_R('#FF0000') }),
+        turfight: makeSilk({ id: 'turfight', t: '#0C0C0C', s: '#FF6BFF', c: '#0C0C0C', btn: '#8B008B', tp: P_V3('#FF6BFF') + '<rect x="14" y="11" width="36" height="4.8" fill="#FF6BFF"/><rect x="14" y="23" width="36" height="4.8" fill="#FF6BFF"/><rect x="14" y="35" width="36" height="4.8" fill="#FF6BFF"/>' }),
+        dmm: makeSilk({ id: 'dmm', t: '#0C0C0C', s: '#0C0C0C', noBtn: true, tp: '<polygon points="15,17 24.5,25 32,17.5 39.5,25 49,17 49,27 39.5,34.5 32,27.5 24.5,34.5 15,27" fill="#00C848"/>', lp: '<polygon points="3,27 8,18 12,24 18,17 20,24 11,35 7,28 3,34" fill="#00C848"/>', rp: '<polygon points="61,27 56,18 52,24 46,17 44,24 53,35 57,28 61,34" fill="#00C848"/>' }),
+        taiki: makeSilk({ id: 'taiki', t: '#00B642', s: '#00B642', tp: P_STARS5('#FFF'), lp: P_VSTRIPE_L('#FFF'), rp: P_VSTRIPE_R('#FFF') }),
+        laurel: makeSilk({ id: 'laurel', t: '#AD003B', s: '#AD003B', tp: P_DOTS6('#FFF'), lp: '<circle cx="10.5" cy="18" r="3.3" fill="#FFF"/><circle cx="11.5" cy="28.5" r="3.3" fill="#FFF"/><circle cx="7" cy="38.5" r="3.3" fill="#FFF"/>', rp: '<circle cx="53.5" cy="18" r="3.3" fill="#FFF"/><circle cx="52.5" cy="28.5" r="3.3" fill="#FFF"/><circle cx="57" cy="38.5" r="3.3" fill="#FFF"/>' }),
+        waraukado: makeSilk({ id: 'waraukado', t: '#FF0000', s: '#FF0000', tp: '<rect x="15" y="21.5" width="34" height="8.8" fill="#D2D2D2"/>' }),
+        ygg: makeSilk({ id: 'ygg', t: '#0C0C0C', s: '#FFF', c: '#FF0000', noBtn: true, tp: P_SAW('#FF0000'), lp: '<rect x="3" y="10" width="18" height="6" fill="#0C0C0C"/><rect x="3" y="19" width="18" height="5.2" fill="#0C0C0C"/><rect x="3" y="29" width="18" height="5.2" fill="#0C0C0C"/>', rp: '<rect x="43" y="10" width="18" height="6" fill="#0C0C0C"/><rect x="43" y="19" width="18" height="5.2" fill="#0C0C0C"/><rect x="43" y="29" width="18" height="5.2" fill="#0C0C0C"/>' }),
+        yushun: makeSilk({ id: 'yushun', t: '#0038FF', s: '#FF0000', tp: P_H3(15,34,'#FFF'), lp: P_H3(3,18,'#FFF'), rp: P_H3(43,18,'#FFF') }),
+        kyoto: makeSilk({ id: 'kyoto', t: '#FFF000', s: '#FFF000', tp: '<line x1="16" y1="6" x2="48" y2="47" stroke="#0038FF" stroke-width="7.5"/><line x1="48" y1="6" x2="16" y2="47" stroke="#0038FF" stroke-width="7.5"/>', lp: P_VSTRIPE_L('#0038FF'), rp: P_VSTRIPE_R('#0038FF') }),
+        insel: makeSilk({ id: 'insel', t: '#FFF', s: '#FFF', tp: '<rect x="19" y="8" width="6.5" height="7" fill="#CCC"/><rect x="32" y="8" width="6.5" height="7" fill="#CCC"/><rect x="25.5" y="15" width="6.5" height="7" fill="#CCC"/><rect x="38.5" y="15" width="6.5" height="7" fill="#CCC"/><rect x="19" y="22" width="6.5" height="7" fill="#CCC"/><rect x="32" y="22" width="6.5" height="7" fill="#CCC"/><rect x="25.5" y="29" width="6.5" height="7" fill="#CCC"/><rect x="38.5" y="29" width="6.5" height="7" fill="#CCC"/><rect x="19" y="36" width="6.5" height="7" fill="#CCC"/><rect x="32" y="36" width="6.5" height="7" fill="#CCC"/>', lp: '<rect x="7" y="15" width="6" height="7" fill="#CCC"/><rect x="13" y="22" width="6" height="7" fill="#CCC"/><rect x="7" y="29" width="6" height="7" fill="#CCC"/><rect x="13" y="36" width="6" height="7" fill="#CCC"/>', rp: '<rect x="51" y="15" width="6" height="7" fill="#CCC"/><rect x="45" y="22" width="6" height="7" fill="#CCC"/><rect x="51" y="29" width="6" height="7" fill="#CCC"/><rect x="45" y="36" width="6" height="7" fill="#CCC"/>' }),
+        blooming: makeSilk({ id: 'blooming', t: '#FFF', s: '#FFF', noBtn: true, tp: P_SAW('#FF0000'), lp: '<rect x="3" y="21" width="18" height="5" fill="#FF0000"/><rect x="3" y="29" width="18" height="5" fill="#FF0000"/>', rp: '<rect x="43" y="21" width="18" height="5" fill="#FF0000"/><rect x="43" y="29" width="18" height="5" fill="#FF0000"/>' })
       };
 
-      function escapeHtml(str) {
-        return String(str == null ? '' : str)
-          .replace(/&/g, '&amp;')
-          .replace(/</g, '&lt;')
-          .replace(/>/g, '&gt;')
-          .replace(/"/g, '&quot;')
-          .replace(/'/g, '&#39;');
+      function esc(s) {
+        return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
       }
 
-      // Load / Save Custom Club Icons
-      function loadCustomIcons() {
-        try {
-          const raw = localStorage.getItem(ICON_STORAGE_KEY);
-          if (!raw) return {};
-          const parsed = JSON.parse(raw);
-          return parsed && typeof parsed === 'object' ? parsed : {};
-        } catch (err) {
-          return {};
+      function getCurrentYear() { return new Date().getFullYear(); }
+      function getHorseAge(h) {
+        if (h && typeof h.birthYear === 'number' && !isNaN(h.birthYear)) {
+          return Math.max(0, getCurrentYear() - h.birthYear);
         }
+        return Math.max(0, parseInt(h && h.age, 10) || 0);
+      }
+      function getAgeLabel(age) { return age === 0 ? '当歳' : age + '歳'; }
+
+      function saveJson(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
       }
 
-      function saveCustomIcons(iconsObj) {
-        try {
-          localStorage.setItem(ICON_STORAGE_KEY, JSON.stringify(iconsObj));
-        } catch (err) {
-          console.warn('Icon save failed:', err);
+      function getClubById(id) { return DEFAULT_CLUBS.find(function (c) { return c.id === id; }) || null; }
+
+      function normalizeClub(val) {
+        const s = String(val || '').trim();
+        if (getClubById(s)) return s;
+        const lower = s.toLowerCase();
+        const byName = DEFAULT_CLUBS.find(function (c) { return c.name === s || c.name.toLowerCase() === lower; });
+        if (byName) return byName.id;
+        for (let i = 0; i < CLUB_MATCHERS.length; i++) {
+          const m = CLUB_MATCHERS[i];
+          for (let j = 0; j < m.k.length; j++) {
+            if (s.indexOf(m.k[j]) !== -1 || lower.indexOf(m.k[j].toLowerCase()) !== -1) return m.id;
+          }
         }
-      }
-
-      function saveCustomClubs(clubsList) {
-        try {
-          localStorage.setItem(CLUBS_STORAGE_KEY, JSON.stringify(clubsList));
-        } catch (err) {
-          console.warn('Clubs save failed:', err);
-        }
-      }
-
-      let customIcons = loadCustomIcons();
-
-      function loadCustomClubs() {
-        try {
-          const raw = localStorage.getItem(CLUBS_STORAGE_KEY);
-          if (!raw) return [];
-          const parsed = JSON.parse(raw);
-          if (!Array.isArray(parsed)) return [];
-          return parsed.filter(function (c) {
-            return c && typeof c.id === 'string' && typeof c.name === 'string' && DEFAULT_CLUB_IDS.indexOf(c.id) === -1;
-          });
-        } catch (err) {
-          return [];
-        }
-      }
-
-      let customClubs = loadCustomClubs();
-
-      function getAllClubs() {
-        return DEFAULT_CLUBS.concat(customClubs);
-      }
-
-      function getClubById(clubId) {
-        return getAllClubs().find(function (c) { return c.id === clubId; }) || null;
-      }
-
-      function normalizeClub(club) {
-        if (getClubById(club)) return club;
-        if (club === 'lord') return 'load';
-        const matched = matchStandardClubId(String(club || ''));
-        if (matched) return matched;
         return DEFAULT_CLUBS[0].id;
       }
 
-      function getClubIconSrc(clubId) {
-        const cid = normalizeClub(clubId);
-        if (customIcons[cid]) return customIcons[cid];
-        if (BUILTIN_SILKS[cid]) return BUILTIN_SILKS[cid];
-        return BUILTIN_SILKS.sunday;
+      function getClubIconSrc(id) {
+        const cid = normalizeClub(id);
+        return BUILTIN_SILKS[cid] || BUILTIN_SILKS.sunday;
+      }
+      function getSilkHTML(id) {
+        const cid = normalizeClub(id);
+        const c = getClubById(cid);
+        return '<img class="silk-img" src="' + getClubIconSrc(cid) + '" alt="' + esc(c ? c.name : '') + '">';
       }
 
-      function getSilkHTML(clubId) {
-        const cid = normalizeClub(clubId);
-        const clubObj = getClubById(cid);
-        const altName = clubObj ? clubObj.name : '';
-        return '<img class="silk-img" src="' + getClubIconSrc(cid) + '" alt="' + escapeHtml(altName) + '">';
-      }
-
-      // Load / Save Horses Data (Empty by default for shared version)
-      function loadData() {
+      // Empty initial state for shared version
+      function loadHorses() {
+        const curY = getCurrentYear();
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
           if (!raw) return [];
           const parsed = JSON.parse(raw);
           if (!Array.isArray(parsed)) return [];
-          return parsed
+          let migrated = false;
+          const out = parsed
             .filter(function (h) { return h && typeof h.name === 'string' && h.name.trim(); })
             .map(function (h, idx) {
+              let by = parseInt(h.birthYear, 10);
+              if (isNaN(by)) {
+                by = curY - Math.max(0, Math.min(30, parseInt(h.age, 10) || 0));
+                migrated = true;
+              }
               return {
-                id: typeof h.id === 'string' && h.id ? h.id : ('h_' + Date.now() + '_' + idx),
+                id: h.id || ('h_' + Date.now() + '_' + idx),
                 name: h.name.trim(),
-                age: Math.max(0, Math.min(12, parseInt(h.age, 10) || 0)),
+                birthYear: by,
                 sex: h.sex === 'filly' ? 'filly' : 'colt',
                 club: normalizeClub(h.club),
-                wins: Math.max(0, Math.min(20, parseInt(h.wins, 10) || 0))
+                wins: Math.max(0, Math.min(20, parseInt(h.wins, 10) || 0)),
+                isLocal: Boolean(h.isLocal)
               };
             });
-        } catch (err) {
+          if (migrated) saveJson(STORAGE_KEY, out);
+          return out;
+        } catch (e) {
           return [];
         }
       }
 
-      function saveData(list) {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
-        } catch (err) {
-          console.warn('Data save failed:', err);
-        }
-      }
-
-      // Load / Save Account Name & Avatar (Empty by default)
       function loadAccountName() {
-        try {
-          return localStorage.getItem(ACCOUNT_STORAGE_KEY) || '';
-        } catch (err) {
-          return '';
-        }
+        try { return localStorage.getItem(ACCOUNT_STORAGE_KEY) || ''; } catch (e) { return ''; }
       }
-
-      function saveAccountName(name) {
-        try {
-          localStorage.setItem(ACCOUNT_STORAGE_KEY, name);
-        } catch (err) {
-          console.warn('Account save failed:', err);
-        }
-      }
-
       function loadAccountAvatar() {
-        try {
-          return localStorage.getItem(ACCOUNT_AVATAR_STORAGE_KEY) || '';
-        } catch (err) {
-          return '';
-        }
+        try { return localStorage.getItem(ACCOUNT_AVATAR_STORAGE_KEY) || ''; } catch (e) { return ''; }
+      }
+      function loadViewMode() {
+        try { return localStorage.getItem(VIEW_MODE_STORAGE_KEY) === 'club' ? 'club' : 'age'; } catch (e) { return 'age'; }
       }
 
-      function saveAccountAvatar(dataUrl) {
-        try {
-          localStorage.setItem(ACCOUNT_AVATAR_STORAGE_KEY, dataUrl || '');
-        } catch (err) {
-          console.warn('Avatar save failed:', err);
-        }
-      }
-
-      // Crop & resize uploaded avatar to a crisp 160x160 square
-      function processAvatarFile(file) {
-        return new Promise(function (resolve, reject) {
-          const reader = new FileReader();
-          reader.onload = function (ev) {
-            const img = new Image();
-            img.onload = function () {
-              const size = 160;
-              const canvas = document.createElement('canvas');
-              canvas.width = size;
-              canvas.height = size;
-              const ctx = canvas.getContext('2d');
-              const minDim = Math.min(img.width, img.height);
-              const sx = (img.width - minDim) / 2;
-              const sy = (img.height - minDim) / 2;
-              ctx.drawImage(img, sx, sy, minDim, minDim, 0, 0, size, size);
-              resolve(canvas.toDataURL('image/png'));
-            };
-            img.onerror = reject;
-            img.src = ev.target.result;
-          };
-          reader.onerror = reject;
-          reader.readAsDataURL(file);
-        });
-      }
-
-      // High-DPI Pre-rendered Gold Coin Medal Cache
+      // Gold Coin Win Medal Cache
       const medalCache = {};
       function getMedalDataUrl(wins) {
         const w = Math.max(0, parseInt(wins, 10) || 0);
         if (w <= 0) return '';
         if (medalCache[w]) return medalCache[w];
-
         const size = 72;
-        const canvas = document.createElement('canvas');
-        canvas.width = size;
-        canvas.height = size;
-        const ctx = canvas.getContext('2d');
-        const cx = size / 2;
-        const cy = size / 2;
-        const r = size * 0.44;
-
-        const grad = ctx.createRadialGradient(cx - r * 0.3, cy - r * 0.3, r * 0.1, cx, cy, r);
-        grad.addColorStop(0, '#FFF5C2');
-        grad.addColorStop(0.45, '#E9C45A');
-        grad.addColorStop(0.85, '#C49428');
-        grad.addColorStop(1, '#8F6412');
-
-        ctx.beginPath();
-        ctx.arc(cx, cy, r, 0, Math.PI * 2);
-        ctx.fillStyle = grad;
-        ctx.fill();
-        ctx.lineWidth = 3;
-        ctx.strokeStyle = '#7A520B';
-        ctx.stroke();
-
-        ctx.beginPath();
-        ctx.arc(cx, cy, r * 0.82, 0, Math.PI * 2);
-        ctx.lineWidth = 1.6;
-        ctx.strokeStyle = 'rgba(255, 248, 210, 0.78)';
-        ctx.stroke();
-
+        const c = document.createElement('canvas');
+        c.width = size; c.height = size;
+        const ctx = c.getContext('2d');
+        const cx = size / 2, cy = size / 2, r = size * 0.44;
+        const g = ctx.createRadialGradient(cx - r * 0.3, cy - r * 0.3, r * 0.1, cx, cy, r);
+        g.addColorStop(0, '#FFF5C2'); g.addColorStop(0.45, '#E9C45A'); g.addColorStop(0.85, '#C49428'); g.addColorStop(1, '#8F6412');
+        ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fillStyle = g; ctx.fill();
+        ctx.lineWidth = 3; ctx.strokeStyle = '#7A520B'; ctx.stroke();
+        ctx.beginPath(); ctx.arc(cx, cy, r * 0.82, 0, Math.PI * 2); ctx.lineWidth = 1.6; ctx.strokeStyle = 'rgba(255,248,210,0.78)'; ctx.stroke();
         ctx.fillStyle = '#3B2502';
         ctx.font = '700 ' + (w >= 10 ? '34px' : '40px') + ' "Noto Sans JP", sans-serif';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         ctx.fillText(String(w), cx, cy + 1.5);
-
-        const url = canvas.toDataURL('image/png');
-        medalCache[w] = url;
-        return url;
+        medalCache[w] = c.toDataURL('image/png');
+        return medalCache[w];
+      }
+      function getMedalHTML(w) {
+        return w > 0 ? '<img class="medal-img" src="' + getMedalDataUrl(w) + '" alt="' + w + '勝">' : '';
       }
 
-      function getMedalHTML(wins) {
-        const w = parseInt(wins, 10) || 0;
-        if (w <= 0) return '';
-        return '<img class="medal-img" src="' + getMedalDataUrl(w) + '" alt="' + w + '勝">';
-      }
-
-      // Toast helper
+      // Toast
       let toastTimer = null;
       function showToast(msg) {
-        const toast = document.getElementById('toast');
-        if (!toast) return;
-        toast.textContent = msg;
-        toast.classList.remove('opacity-0', 'translate-y-2');
-        toast.classList.add('opacity-100', 'translate-y-0');
+        const el = document.getElementById('toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.remove('opacity-0', 'translate-y-2');
+        el.classList.add('opacity-100', 'translate-y-0');
         if (toastTimer) clearTimeout(toastTimer);
         toastTimer = setTimeout(function () {
-          toast.classList.remove('opacity-100', 'translate-y-0');
-          toast.classList.add('opacity-0', 'translate-y-2');
+          el.classList.remove('opacity-100', 'translate-y-0');
+          el.classList.add('opacity-0', 'translate-y-2');
         }, 2200);
       }
 
-      // Application State
-      let horses = loadData();
+      // App State
+      let horses = loadHorses();
       let accountName = loadAccountName();
       let accountAvatar = loadAccountAvatar();
+      let viewMode = loadViewMode();
+
+      function isMobileOrTouch() {
+        return /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
+          (navigator.maxTouchPoints > 1 && /Macintosh/i.test(navigator.userAgent)) ||
+          ('ontouchstart' in window && window.innerWidth < 1024);
+      }
 
       function initApp() {
         const tbody = document.getElementById('portfolio-tbody');
         const totalAll = document.getElementById('total-all');
         const totalColts = document.getElementById('total-colts');
         const totalFillies = document.getElementById('total-fillies');
+        const headerTitleText = document.getElementById('header-title-text');
+        const headerSubtitleText = document.getElementById('header-subtitle-text');
+        const thColLeft = document.getElementById('th-col-left');
+        const thColColt = document.getElementById('th-col-colt');
+        const thColFilly = document.getElementById('th-col-filly');
+        const btnViewAge = document.getElementById('btn-view-age');
+        const btnViewClub = document.getElementById('btn-view-club');
+        const btnCsvModal = document.getElementById('btn-csv-modal');
 
-        // Nickname & Avatar elements
+        // Show CSV button ONLY on PC
+        if (!isMobileOrTouch()) {
+          btnCsvModal.classList.remove('hidden');
+        }
+
+        // Account Bar
         const headerAccountWrap = document.getElementById('header-account-wrap');
         const headerAccountDisplay = document.getElementById('header-account-display');
         const headerAccountAvatar = document.getElementById('header-account-avatar');
-        const accountModal = document.getElementById('account-modal');
-        const accountForm = document.getElementById('account-form');
-        const editAccountName = document.getElementById('edit-account-name');
-        const editAccountAvatarInput = document.getElementById('edit-account-avatar');
-        const accountAvatarPreview = document.getElementById('account-avatar-preview');
-        const btnClearAccountAvatar = document.getElementById('btn-clear-account-avatar');
-        let pendingAccountAvatar = '';
-
-        // Horse Modal elements
-        const horseModal = document.getElementById('horse-modal');
-        const horseForm = document.getElementById('horse-form');
-        const modalTitle = document.getElementById('modal-title');
-        const editId = document.getElementById('edit-id');
-        const editName = document.getElementById('edit-name');
-        const editAge = document.getElementById('edit-age');
-        const editSex = document.getElementById('edit-sex');
-        const editWins = document.getElementById('edit-wins');
-        const clubRadioList = document.getElementById('club-radio-list');
-        const previewMedal = document.getElementById('preview-medal');
-        const btnDeleteHorse = document.getElementById('btn-delete-horse');
-
-        // Club Settings Modal elements
-        const iconModal = document.getElementById('icon-modal');
-        const clubSettingsList = document.getElementById('club-settings-list');
-        const addClubForm = document.getElementById('add-club-form');
-        const newClubName = document.getElementById('new-club-name');
-        const newClubImageInput = document.getElementById('new-club-image');
-        const newClubPreview = document.getElementById('new-club-preview');
-        const newClubImageNote = document.getElementById('new-club-image-note');
-        let pendingNewClubImage = '';
-
-        // Export Modal elements
-        const exportModal = document.getElementById('export-modal');
-        const exportPreviewImg = document.getElementById('export-preview-img');
-        const exportGuideText = document.getElementById('export-guide-text');
-        const btnSharePng = document.getElementById('btn-share-png');
-        const btnOpenTab = document.getElementById('btn-open-tab');
-        const btnDownloadPng = document.getElementById('btn-download-png');
-        let lastExportDataUrl = '';
-        let lastExportBlob = null;
 
         function renderAccountHeader() {
-          const trimmed = (accountName || '').trim();
-          if (trimmed) {
-            headerAccountDisplay.textContent = trimmed;
+          const t = (accountName || '').trim();
+          if (t) {
+            headerAccountDisplay.textContent = t;
             if (accountAvatar) {
               headerAccountAvatar.src = accountAvatar;
               headerAccountAvatar.classList.remove('hidden');
@@ -1418,75 +825,93 @@
           }
         }
 
-        function getAgeLabel(age) {
-          return age === 0 ? '当歳' : age + '歳';
+        function updateViewModeUI() {
+          if (viewMode === 'club') {
+            btnViewClub.className = 'rounded px-2 py-0.5 text-[11px] font-bold transition bg-[#173B2A] text-[#FBF9F2]';
+            btnViewAge.className = 'rounded px-2 py-0.5 text-[11px] font-bold transition bg-white text-[#173B2A] hover:bg-[#F3ECE0]';
+            headerTitleText.textContent = '出資馬 クラブ別ポートフォリオ';
+            headerSubtitleText.textContent = 'RACEHORSE CLUB PORTFOLIO';
+            thColLeft.textContent = 'クラブ';
+            thColLeft.style.width = '20%';
+            thColColt.style.width = '40%';
+            thColFilly.style.width = '40%';
+          } else {
+            btnViewAge.className = 'rounded px-2 py-0.5 text-[11px] font-bold transition bg-[#173B2A] text-[#FBF9F2]';
+            btnViewClub.className = 'rounded px-2 py-0.5 text-[11px] font-bold transition bg-white text-[#173B2A] hover:bg-[#F3ECE0]';
+            headerTitleText.textContent = '出資馬 世代別ポートフォリオ';
+            headerSubtitleText.textContent = 'RACEHORSE GENERATIONAL PORTFOLIO';
+            thColLeft.textContent = '世代';
+            thColLeft.style.width = '10%';
+            thColColt.style.width = '45%';
+            thColFilly.style.width = '45%';
+          }
         }
 
-        function renderHorseCell(list) {
-          if (!list || list.length === 0) {
-            return '<span class="text-xs font-medium text-[#9A907D]">—</span>';
+        btnViewAge.addEventListener('click', function () {
+          if (viewMode === 'age') return;
+          viewMode = 'age';
+          try { localStorage.setItem(VIEW_MODE_STORAGE_KEY, 'age'); } catch (e) {}
+          render();
+        });
+        btnViewClub.addEventListener('click', function () {
+          if (viewMode === 'club') return;
+          viewMode = 'club';
+          try { localStorage.setItem(VIEW_MODE_STORAGE_KEY, 'club'); } catch (e) {}
+          render();
+        });
+
+        function getClubGroups() {
+          const orderMap = {};
+          DEFAULT_CLUBS.forEach(function (c, i) { orderMap[c.id] = i; });
+          const map = {};
+          horses.forEach(function (h, idx) {
+            const cid = normalizeClub(h.club);
+            if (!map[cid]) {
+              const cObj = getClubById(cid);
+              map[cid] = { clubId: cid, clubName: cObj ? cObj.name : cid, order: orderMap[cid] != null ? orderMap[cid] : 9999, colts: [], fillies: [] };
+            }
+            const item = { horse: h, idx: idx };
+            if (h.sex === 'filly') map[cid].fillies.push(item); else map[cid].colts.push(item);
+          });
+          function sortClubHorses(arr) {
+            return arr.sort(function (a, b) {
+              const ad = getHorseAge(b.horse) - getHorseAge(a.horse);
+              if (ad !== 0) return ad;
+              const wd = (b.horse.wins || 0) - (a.horse.wins || 0);
+              return wd !== 0 ? wd : a.idx - b.idx;
+            }).map(function (x) { return x.horse; });
           }
+          return Object.keys(map).map(function (cid) {
+            const g = map[cid];
+            const colts = sortClubHorses(g.colts);
+            const fillies = sortClubHorses(g.fillies);
+            return { clubId: g.clubId, clubName: g.clubName, order: g.order, colts: colts, fillies: fillies, total: colts.length + fillies.length };
+          }).sort(function (a, b) { return b.total !== a.total ? b.total - a.total : a.order - b.order; });
+        }
+
+        function renderHorseCell(list, mode) {
+          if (!list || list.length === 0) return '<span class="text-xs font-medium text-[#9A907D]">—</span>';
           return '<div class="horse-list">' + list.map(function (h) {
-            return '<div class="horse-row" data-id="' + escapeHtml(h.id) + '" role="button" tabindex="0" title="クリックして編集">' +
-              getSilkHTML(h.club) +
-              '<span class="horse-name">' + escapeHtml(h.name) + '</span>' +
-              getMedalHTML(h.wins) +
+            const prefix = mode === 'club'
+              ? '<span class="age-badge">' + esc(getAgeLabel(getHorseAge(h))) + '</span>'
+              : getSilkHTML(h.club);
+            const localBadge = h.isLocal ? '<span class="local-badge">地方</span>' : '';
+            return '<div class="horse-row" data-id="' + esc(h.id) + '" role="button" tabindex="0" title="クリックして編集">' +
+              prefix + '<span class="horse-name">' + esc(h.name) + '</span>' + localBadge + getMedalHTML(h.wins) +
             '</div>';
           }).join('') + '</div>';
         }
 
-        function render() {
-          renderAccountHeader();
-
-          const ageSet = new Set();
-          horses.forEach(function (h) { ageSet.add(h.age); });
-          const ages = Array.from(ageSet).sort(function (a, b) { return b - a; });
-
-          if (ages.length === 0) {
-            tbody.innerHTML = '<tr><td colspan="3" class="py-8 text-center text-xs text-[#6B6356]">まだ出資馬が登録されていません。「＋ 出資馬を追加」から登録してください。</td></tr>';
-          } else {
-            tbody.innerHTML = ages.map(function (age) {
-              const colts = horses.filter(function (h) { return h.age === age && h.sex === 'colt'; });
-              const fillies = horses.filter(function (h) { return h.age === age && h.sex === 'filly'; });
-              const rowTotal = colts.length + fillies.length;
-              return '<tr>' +
-                '<td class="age-cell font-bold text-[#173B2A] leading-tight">' +
-                  '<div style="font-size: clamp(11px, 2.5vw, 13.5px);">' + escapeHtml(getAgeLabel(age)) + '</div>' +
-                  '<div style="font-size: clamp(9.5px, 2.1vw, 11px); font-weight: 500; color: #5C5343;">(' + rowTotal + ')</div>' +
-                '</td>' +
-                '<td class="' + (colts.length === 0 ? 'empty-dash-cell' : '') + '">' + renderHorseCell(colts) + '</td>' +
-                '<td class="' + (fillies.length === 0 ? 'empty-dash-cell' : '') + '">' + renderHorseCell(fillies) + '</td>' +
-              '</tr>';
-            }).join('');
-          }
-
-          const coltCount = horses.filter(function (h) { return h.sex === 'colt'; }).length;
-          const fillyCount = horses.filter(function (h) { return h.sex === 'filly'; }).length;
-          totalAll.innerHTML = '<div style="font-size: clamp(10.5px, 2.4vw, 12.5px);">合計</div><div style="font-size: clamp(10px, 2.2vw, 12px);">(' + horses.length + ')</div>';
-          totalColts.textContent = '(' + coltCount + ')';
-          totalFillies.textContent = '(' + fillyCount + ')';
-
-          requestAnimationFrame(fitHorseRows);
-        }
-
-        // スマホ等で長い馬名が中央線や右枠に掛からないよう行ごとに自動縮小フィット
         function fitHorseRows() {
-          const rows = tbody.querySelectorAll('.horse-row');
-          rows.forEach(function (row) {
+          tbody.querySelectorAll('.horse-row').forEach(function (row) {
             const nameEl = row.querySelector('.horse-name');
             const listEl = row.parentElement;
             if (!nameEl || !listEl) return;
-
             nameEl.style.fontSize = '';
             nameEl.style.letterSpacing = '';
-
             const availW = listEl.clientWidth - 2;
             if (availW <= 0) return;
-
-            if (row.scrollWidth > availW) {
-              nameEl.style.letterSpacing = '-0.04em';
-            }
-
+            if (row.scrollWidth > availW) nameEl.style.letterSpacing = '-0.04em';
             let size = parseFloat(window.getComputedStyle(nameEl).fontSize) || 12;
             let guard = 0;
             while (row.scrollWidth > availW && size > 8.5 && guard < 16) {
@@ -1497,127 +922,224 @@
           });
         }
 
-        // Club Radio List in Horse Modal
-        function renderClubRadioOptions(selectedClubId) {
-          const allClubs = getAllClubs();
-          const activeId = normalizeClub(selectedClubId || 'sunday');
-          clubRadioList.innerHTML = allClubs.map(function (c) {
-            const checkedAttr = c.id === activeId ? ' checked' : '';
+        function render() {
+          renderAccountHeader();
+          updateViewModeUI();
+          if (horses.length === 0) {
+            tbody.innerHTML = '<tr><td colspan="3" class="py-8 text-center text-xs text-[#6B6356]">まだ出資馬が登録されていません。「＋ 出資馬を追加」から登録してください。</td></tr>';
+          } else if (viewMode === 'club') {
+            tbody.innerHTML = getClubGroups().map(function (g) {
+              return '<tr>' +
+                '<td class="club-cell"><div class="club-cell-stack">' +
+                  '<img class="club-cell-silk" src="' + getClubIconSrc(g.clubId) + '" alt="' + esc(g.clubName) + '">' +
+                  '<div class="club-cell-name">' + esc(g.clubName) + '</div>' +
+                  '<div class="club-cell-count">(' + g.total + ')</div>' +
+                '</div></td>' +
+                '<td class="' + (g.colts.length === 0 ? 'empty-dash-cell' : '') + '">' + renderHorseCell(g.colts, 'club') + '</td>' +
+                '<td class="' + (g.fillies.length === 0 ? 'empty-dash-cell' : '') + '">' + renderHorseCell(g.fillies, 'club') + '</td>' +
+              '</tr>';
+            }).join('');
+          } else {
+            const ages = Array.from(new Set(horses.map(getHorseAge))).sort(function (a, b) { return b - a; });
+            tbody.innerHTML = ages.map(function (age) {
+              const colts = horses.filter(function (h) { return getHorseAge(h) === age && h.sex === 'colt'; });
+              const fillies = horses.filter(function (h) { return getHorseAge(h) === age && h.sex === 'filly'; });
+              return '<tr>' +
+                '<td class="age-cell font-bold text-[#173B2A] leading-tight">' +
+                  '<div style="font-size: clamp(11px, 2.5vw, 13.5px);">' + esc(getAgeLabel(age)) + '</div>' +
+                  '<div style="font-size: clamp(9.5px, 2.1vw, 11px); font-weight: 500; color: #5C5343;">(' + (colts.length + fillies.length) + ')</div>' +
+                '</td>' +
+                '<td class="' + (colts.length === 0 ? 'empty-dash-cell' : '') + '">' + renderHorseCell(colts, 'age') + '</td>' +
+                '<td class="' + (fillies.length === 0 ? 'empty-dash-cell' : '') + '">' + renderHorseCell(fillies, 'age') + '</td>' +
+              '</tr>';
+            }).join('');
+          }
+          const coltCount = horses.filter(function (h) { return h.sex === 'colt'; }).length;
+          const fillyCount = horses.filter(function (h) { return h.sex === 'filly'; }).length;
+          totalAll.innerHTML = '<div style="font-size: clamp(10.5px, 2.4vw, 12.5px);">合計</div><div style="font-size: clamp(10px, 2.2vw, 12px);">(' + horses.length + ')</div>';
+          totalColts.textContent = '(' + coltCount + ')';
+          totalFillies.textContent = '(' + fillyCount + ')';
+          requestAnimationFrame(fitHorseRows);
+        }
+
+        // --- Add / Edit Horse Modal (Single + Batch) ---
+        const horseModal = document.getElementById('horse-modal');
+        const horseForm = document.getElementById('horse-form');
+        const modalTitle = document.getElementById('modal-title');
+        const horseModeTabs = document.getElementById('horse-mode-tabs');
+        const tabSingle = document.getElementById('tab-single');
+        const tabBatch = document.getElementById('tab-batch');
+        const singleNameWrap = document.getElementById('single-name-wrap');
+        const singleWinsWrap = document.getElementById('single-wins-wrap');
+        const batchNamesWrap = document.getElementById('batch-names-wrap');
+        const batchNamesInput = document.getElementById('batch-names');
+        const batchCountLabel = document.getElementById('batch-count-label');
+        const editId = document.getElementById('edit-id');
+        const editName = document.getElementById('edit-name');
+        const editAge = document.getElementById('edit-age');
+        const editSex = document.getElementById('edit-sex');
+        const editIsLocal = document.getElementById('edit-is-local');
+        const editWins = document.getElementById('edit-wins');
+        const clubRadioList = document.getElementById('club-radio-list');
+        const previewMedal = document.getElementById('preview-medal');
+        const btnDeleteHorse = document.getElementById('btn-delete-horse');
+        const btnSubmitHorse = document.getElementById('btn-submit-horse');
+        let addMode = 'single';
+
+        function setAddMode(mode) {
+          addMode = mode === 'batch' ? 'batch' : 'single';
+          if (addMode === 'batch') {
+            tabBatch.className = 'rounded-md py-1.5 text-xs font-bold transition bg-[#173B2A] text-white shadow-sm';
+            tabSingle.className = 'rounded-md py-1.5 text-xs font-bold transition bg-transparent text-[#173B2A] hover:bg-white/60';
+            singleNameWrap.classList.add('hidden');
+            singleWinsWrap.classList.add('hidden');
+            batchNamesWrap.classList.remove('hidden');
+            btnSubmitHorse.textContent = 'まとめて登録';
+            updateBatchCount();
+          } else {
+            tabSingle.className = 'rounded-md py-1.5 text-xs font-bold transition bg-[#173B2A] text-white shadow-sm';
+            tabBatch.className = 'rounded-md py-1.5 text-xs font-bold transition bg-transparent text-[#173B2A] hover:bg-white/60';
+            singleNameWrap.classList.remove('hidden');
+            singleWinsWrap.classList.remove('hidden');
+            batchNamesWrap.classList.add('hidden');
+            btnSubmitHorse.textContent = '保存';
+          }
+        }
+        function getBatchLines() {
+          return (batchNamesInput.value || '').split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+        }
+        function updateBatchCount() {
+          batchCountLabel.textContent = getBatchLines().length + '頭';
+        }
+        tabSingle.addEventListener('click', function () { setAddMode('single'); });
+        tabBatch.addEventListener('click', function () { setAddMode('batch'); });
+        batchNamesInput.addEventListener('input', updateBatchCount);
+
+        function renderClubRadios(selectedId) {
+          const active = normalizeClub(selectedId || 'sunday');
+          clubRadioList.innerHTML = DEFAULT_CLUBS.map(function (c) {
             return '<label class="cursor-pointer">' +
-              '<input type="radio" name="edit-club" value="' + escapeHtml(c.id) + '" class="peer sr-only"' + checkedAttr + '>' +
+              '<input type="radio" name="edit-club" value="' + esc(c.id) + '" class="peer sr-only"' + (c.id === active ? ' checked' : '') + '>' +
               '<div class="flex items-center gap-1.5 rounded-lg border border-[#C5A059]/70 bg-white py-1.5 px-2 text-xs font-bold peer-checked:border-[#173B2A] peer-checked:bg-[#D4B46A]/35 peer-checked:ring-1 peer-checked:ring-[#173B2A] transition">' +
                 '<span class="icon-preview-box inline-flex shrink-0 items-center justify-center">' + getSilkHTML(c.id) + '</span>' +
-                '<span class="truncate">' + escapeHtml(c.name) + '</span>' +
+                '<span class="truncate">' + esc(c.name) + '</span>' +
               '</div>' +
             '</label>';
           }).join('');
         }
-
-        function updateModalMedalPreview() {
+        function updateModalMedal() {
           const w = Math.max(0, Math.min(20, parseInt(editWins.value, 10) || 0));
           previewMedal.innerHTML = w > 0 ? getMedalHTML(w) : '<span class="text-[11px] text-[#7A7265]">未勝利</span>';
         }
 
         function openHorseModal(horse) {
+          editAge.querySelectorAll('option[data-temp-age="true"]').forEach(function (o) { o.remove(); });
           if (horse) {
+            const age = getHorseAge(horse);
             modalTitle.textContent = '馬の情報を編集';
+            horseModeTabs.classList.add('hidden');
+            setAddMode('single');
             editId.value = horse.id;
             editName.value = horse.name;
-            editAge.value = String(horse.age);
+            if (age > 10) {
+              const opt = document.createElement('option');
+              opt.value = String(age); opt.textContent = age + '歳'; opt.setAttribute('data-temp-age', 'true');
+              editAge.appendChild(opt);
+            }
+            editAge.value = String(age);
             editSex.value = horse.sex;
+            editIsLocal.checked = Boolean(horse.isLocal);
             editWins.value = String(horse.wins);
-            renderClubRadioOptions(horse.club);
+            renderClubRadios(horse.club);
             btnDeleteHorse.classList.remove('hidden');
           } else {
             modalTitle.textContent = '出資馬を追加';
+            horseModeTabs.classList.remove('hidden');
+            setAddMode('single');
             editId.value = '';
             editName.value = '';
+            batchNamesInput.value = '';
             editAge.value = '2';
             editSex.value = 'colt';
+            editIsLocal.checked = false;
             editWins.value = '0';
-            renderClubRadioOptions('sunday');
+            renderClubRadios('sunday');
             btnDeleteHorse.classList.add('hidden');
           }
-          updateModalMedalPreview();
+          updateModalMedal();
           horseModal.classList.remove('hidden');
           horseModal.classList.add('flex');
-          setTimeout(function () { editName.focus(); }, 30);
+          setTimeout(function () { (addMode === 'batch' ? batchNamesInput : editName).focus(); }, 30);
         }
-
         function closeHorseModal() {
           horseModal.classList.add('hidden');
           horseModal.classList.remove('flex');
         }
 
-        // Table Click / Keyboard Edit
         tbody.addEventListener('click', function (e) {
           const row = e.target.closest('.horse-row');
           if (!row) return;
-          const id = row.getAttribute('data-id');
-          const found = horses.find(function (h) { return h.id === id; });
-          if (found) openHorseModal(found);
+          const h = horses.find(function (x) { return x.id === row.getAttribute('data-id'); });
+          if (h) openHorseModal(h);
         });
-
         tbody.addEventListener('keydown', function (e) {
           if (e.key !== 'Enter' && e.key !== ' ') return;
           const row = e.target.closest('.horse-row');
           if (!row) return;
           e.preventDefault();
-          const id = row.getAttribute('data-id');
-          const found = horses.find(function (h) { return h.id === id; });
-          if (found) openHorseModal(found);
+          const h = horses.find(function (x) { return x.id === row.getAttribute('data-id'); });
+          if (h) openHorseModal(h);
         });
-
-        document.getElementById('btn-add-horse').addEventListener('click', function () {
-          openHorseModal(null);
-        });
+        document.getElementById('btn-add-horse').addEventListener('click', function () { openHorseModal(null); });
         document.getElementById('btn-close-modal').addEventListener('click', closeHorseModal);
         document.getElementById('btn-cancel-modal').addEventListener('click', closeHorseModal);
-        horseModal.addEventListener('click', function (e) {
-          if (e.target === horseModal) closeHorseModal();
-        });
-
+        horseModal.addEventListener('click', function (e) { if (e.target === horseModal) closeHorseModal(); });
         document.getElementById('btn-wins-minus').addEventListener('click', function () {
-          const v = Math.max(0, (parseInt(editWins.value, 10) || 0) - 1);
-          editWins.value = String(v);
-          updateModalMedalPreview();
+          editWins.value = String(Math.max(0, (parseInt(editWins.value, 10) || 0) - 1));
+          updateModalMedal();
         });
         document.getElementById('btn-wins-plus').addEventListener('click', function () {
-          const v = Math.min(20, (parseInt(editWins.value, 10) || 0) + 1);
-          editWins.value = String(v);
-          updateModalMedalPreview();
+          editWins.value = String(Math.min(20, (parseInt(editWins.value, 10) || 0) + 1));
+          updateModalMedal();
         });
-        editWins.addEventListener('input', updateModalMedalPreview);
+        editWins.addEventListener('input', updateModalMedal);
 
         horseForm.addEventListener('submit', function (e) {
           e.preventDefault();
-          const name = editName.value.trim();
-          if (!name) return;
-          const age = Math.max(0, Math.min(12, parseInt(editAge.value, 10) || 0));
+          const age = Math.max(0, Math.min(30, parseInt(editAge.value, 10) || 0));
+          const birthYear = getCurrentYear() - age;
           const sex = editSex.value === 'filly' ? 'filly' : 'colt';
-          const selectedClub = horseForm.querySelector('input[name="edit-club"]:checked');
-          const club = normalizeClub(selectedClub ? selectedClub.value : 'sunday');
-          const wins = Math.max(0, Math.min(20, parseInt(editWins.value, 10) || 0));
+          const isLocal = Boolean(editIsLocal.checked);
+          const clubRadio = horseForm.querySelector('input[name="edit-club"]:checked');
+          const club = normalizeClub(clubRadio ? clubRadio.value : 'sunday');
           const id = editId.value;
 
+          if (!id && addMode === 'batch') {
+            const names = getBatchLines();
+            if (names.length === 0) { showToast('馬名を1行以上入力してください'); return; }
+            const baseTs = Date.now();
+            names.forEach(function (n, i) {
+              horses.push({ id: 'h_' + baseTs + '_' + i, name: n, birthYear: birthYear, sex: sex, club: club, wins: 0, isLocal: isLocal });
+            });
+            saveJson(STORAGE_KEY, horses);
+            render();
+            closeHorseModal();
+            showToast(names.length + '頭をまとめて追加しました');
+            return;
+          }
+
+          const name = editName.value.trim();
+          if (!name) { showToast('馬名を入力してください'); editName.focus(); return; }
+          const wins = Math.max(0, Math.min(20, parseInt(editWins.value, 10) || 0));
           if (id) {
             const idx = horses.findIndex(function (h) { return h.id === id; });
-            if (idx !== -1) {
-              horses[idx] = { id: id, name: name, age: age, sex: sex, club: club, wins: wins };
-            }
+            if (idx !== -1) horses[idx] = { id: id, name: name, birthYear: birthYear, sex: sex, club: club, wins: wins, isLocal: isLocal };
             showToast('馬の情報を更新しました');
           } else {
-            horses.push({
-              id: 'h_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7),
-              name: name,
-              age: age,
-              sex: sex,
-              club: club,
-              wins: wins
-            });
+            horses.push({ id: 'h_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6), name: name, birthYear: birthYear, sex: sex, club: club, wins: wins, isLocal: isLocal });
             showToast('「' + name + '」を追加しました');
           }
-          saveData(horses);
+          saveJson(STORAGE_KEY, horses);
           render();
           closeHorseModal();
         });
@@ -1626,27 +1148,33 @@
           const id = editId.value;
           if (!id) return;
           horses = horses.filter(function (h) { return h.id !== id; });
-          saveData(horses);
+          saveJson(STORAGE_KEY, horses);
           render();
           closeHorseModal();
           showToast('馬を削除しました');
         });
 
-        // Nickname & Avatar Modal Listeners
-        function renderAccountAvatarPreview() {
-          if (pendingAccountAvatar) {
-            accountAvatarPreview.innerHTML = '<img src="' + pendingAccountAvatar + '" alt="アイコンプレビュー" class="h-full w-full object-cover">';
+        // --- Nickname & Avatar Modal ---
+        const accountModal = document.getElementById('account-modal');
+        const editAccountName = document.getElementById('edit-account-name');
+        const editAccountAvatar = document.getElementById('edit-account-avatar');
+        const accountAvatarPreview = document.getElementById('account-avatar-preview');
+        const btnClearAccountAvatar = document.getElementById('btn-clear-account-avatar');
+        let pendingAvatar = '';
+
+        function renderAvatarPreview() {
+          if (pendingAvatar) {
+            accountAvatarPreview.innerHTML = '<img src="' + pendingAvatar + '" alt="プレビュー" class="h-full w-full object-cover">';
             btnClearAccountAvatar.classList.remove('hidden');
           } else {
             accountAvatarPreview.innerHTML = '未設定';
             btnClearAccountAvatar.classList.add('hidden');
           }
         }
-
         function openAccountModal() {
           editAccountName.value = accountName || '';
-          pendingAccountAvatar = accountAvatar || '';
-          renderAccountAvatarPreview();
+          pendingAvatar = accountAvatar || '';
+          renderAvatarPreview();
           accountModal.classList.remove('hidden');
           accountModal.classList.add('flex');
           setTimeout(function () { editAccountName.focus(); }, 30);
@@ -1657,181 +1185,178 @@
         }
         document.getElementById('btn-account-settings').addEventListener('click', openAccountModal);
         headerAccountWrap.addEventListener('click', openAccountModal);
-        headerAccountWrap.addEventListener('keydown', function (e) {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            openAccountModal();
-          }
-        });
+        headerAccountWrap.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openAccountModal(); } });
         document.getElementById('btn-close-account-modal').addEventListener('click', closeAccountModal);
         document.getElementById('btn-cancel-account-modal').addEventListener('click', closeAccountModal);
-        accountModal.addEventListener('click', function (e) {
-          if (e.target === accountModal) closeAccountModal();
-        });
-        editAccountAvatarInput.addEventListener('change', async function (e) {
+        accountModal.addEventListener('click', function (e) { if (e.target === accountModal) closeAccountModal(); });
+
+        editAccountAvatar.addEventListener('change', function (e) {
           const file = e.target.files && e.target.files[0];
           if (!file) return;
-          try {
-            pendingAccountAvatar = await processAvatarFile(file);
-            renderAccountAvatarPreview();
-          } catch (err) {
-            showToast('画像の読み込みに失敗しました');
-          }
-          editAccountAvatarInput.value = '';
+          const reader = new FileReader();
+          reader.onload = function (ev) {
+            const img = new Image();
+            img.onload = function () {
+              const c = document.createElement('canvas');
+              c.width = 160; c.height = 160;
+              const minD = Math.min(img.width, img.height);
+              c.getContext('2d').drawImage(img, (img.width - minD) / 2, (img.height - minD) / 2, minD, minD, 0, 0, 160, 160);
+              pendingAvatar = c.toDataURL('image/png');
+              renderAvatarPreview();
+            };
+            img.src = ev.target.result;
+          };
+          reader.readAsDataURL(file);
+          editAccountAvatar.value = '';
         });
-        btnClearAccountAvatar.addEventListener('click', function () {
-          pendingAccountAvatar = '';
-          renderAccountAvatarPreview();
-        });
+        btnClearAccountAvatar.addEventListener('click', function () { pendingAvatar = ''; renderAvatarPreview(); });
         document.getElementById('btn-clear-account').addEventListener('click', function () {
-          accountName = '';
-          accountAvatar = '';
-          pendingAccountAvatar = '';
-          saveAccountName('');
-          saveAccountAvatar('');
-          renderAccountHeader();
-          closeAccountModal();
-          showToast('ニックネームを非表示にしました');
+          accountName = ''; accountAvatar = ''; pendingAvatar = '';
+          try { localStorage.setItem(ACCOUNT_STORAGE_KEY, ''); localStorage.setItem(ACCOUNT_AVATAR_STORAGE_KEY, ''); } catch (e) {}
+          renderAccountHeader(); closeAccountModal(); showToast('ニックネームを非表示にしました');
         });
-        accountForm.addEventListener('submit', function (e) {
+        document.getElementById('account-form').addEventListener('submit', function (e) {
           e.preventDefault();
           accountName = editAccountName.value.trim();
-          accountAvatar = pendingAccountAvatar || '';
-          saveAccountName(accountName);
-          saveAccountAvatar(accountAvatar);
-          renderAccountHeader();
-          closeAccountModal();
+          accountAvatar = pendingAvatar || '';
+          try { localStorage.setItem(ACCOUNT_STORAGE_KEY, accountName); localStorage.setItem(ACCOUNT_AVATAR_STORAGE_KEY, accountAvatar); } catch (err) {}
+          renderAccountHeader(); closeAccountModal();
           showToast(accountName ? 'ニックネームを保存しました' : 'ニックネームを非表示にしました');
         });
 
-        // Club Settings Modal (Custom Clubs Only)
-        function renderNewClubPreview() {
-          if (pendingNewClubImage) {
-            newClubPreview.innerHTML = '<img class="silk-img" src="' + pendingNewClubImage + '" alt="">';
-            newClubImageNote.classList.remove('hidden');
-          } else {
-            newClubPreview.innerHTML = '<span class="text-[10px] text-[#8A8070]">未選択</span>';
-            newClubImageNote.classList.add('hidden');
-          }
-        }
+        // --- PC-Only CSV Import / Export Modal ---
+        const csvModal = document.getElementById('csv-modal');
+        const csvFileInput = document.getElementById('csv-file-input');
+        function closeCsvModal() { csvModal.classList.add('hidden'); csvModal.classList.remove('flex'); }
+        btnCsvModal.addEventListener('click', function () { csvModal.classList.remove('hidden'); csvModal.classList.add('flex'); });
+        document.getElementById('btn-close-csv-modal').addEventListener('click', closeCsvModal);
+        document.getElementById('btn-done-csv-modal').addEventListener('click', closeCsvModal);
+        csvModal.addEventListener('click', function (e) { if (e.target === csvModal) closeCsvModal(); });
 
-        function refreshClubPreviews() {
-          if (customClubs.length === 0) {
-            clubSettingsList.innerHTML = '<p class="rounded-lg border border-dashed border-[#C5A059]/60 bg-white/70 px-3 py-2.5 text-center text-[11px] text-[#6B6356]">追加したクラブはまだありません</p>';
-          } else {
-            clubSettingsList.innerHTML = customClubs.map(function (c) {
-              return '<div class="flex items-center justify-between gap-2 rounded-lg border border-[#C5A059]/60 bg-white p-2">' +
-                '<div class="flex items-center gap-2.5 min-w-0">' +
-                  '<span class="icon-preview-box inline-flex h-8 w-8 shrink-0 items-center justify-center rounded bg-[#FBF9F2] border border-[#E5DCC5]">' + getSilkHTML(c.id) + '</span>' +
-                  '<span class="text-xs font-bold text-[#1A1A1A] truncate">' + escapeHtml(c.name) + '</span>' +
-                '</div>' +
-                '<div class="flex items-center gap-1 shrink-0">' +
-                  '<label class="cursor-pointer rounded bg-[#173B2A] px-2 py-1 text-[11px] font-bold text-white hover:bg-[#0E2519]">' +
-                    '画像' +
-                    '<input type="file" accept="image/*" class="hidden icon-upload-input" data-club="' + escapeHtml(c.id) + '">' +
-                  '</label>' +
-                  '<button type="button" class="club-delete-btn rounded border border-[#B93228]/50 px-2 py-1 text-[11px] font-bold text-[#B93228] hover:bg-[#B93228]/10" data-club="' + escapeHtml(c.id) + '">削除</button>' +
-                '</div>' +
-              '</div>';
-            }).join('');
-          }
-          renderNewClubPreview();
+        function csvCell(v) {
+          const s = String(v == null ? '' : v);
+          return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
         }
-
-        function openIconModal() {
-          refreshClubPreviews();
-          iconModal.classList.remove('hidden');
-          iconModal.classList.add('flex');
-        }
-        function closeIconModal() {
-          iconModal.classList.add('hidden');
-          iconModal.classList.remove('flex');
-        }
-        document.getElementById('btn-icon-settings').addEventListener('click', openIconModal);
-        document.getElementById('btn-close-icon-modal').addEventListener('click', closeIconModal);
-        document.getElementById('btn-done-icon-modal').addEventListener('click', closeIconModal);
-        iconModal.addEventListener('click', function (e) {
-          if (e.target === iconModal) closeIconModal();
-        });
-
-        clubSettingsList.addEventListener('change', function (e) {
-          const input = e.target.closest('.icon-upload-input');
-          if (!input) return;
-          const clubId = input.getAttribute('data-club');
-          const file = input.files && input.files[0];
-          if (!clubId || !file) return;
-          const reader = new FileReader();
-          reader.onload = function (ev) {
-            customIcons[clubId] = ev.target.result;
-            saveCustomIcons(customIcons);
-            refreshClubPreviews();
-            render();
-            showToast('勝負服画像を更新しました');
-          };
-          reader.readAsDataURL(file);
-          input.value = '';
-        });
-
-        clubSettingsList.addEventListener('click', function (e) {
-          const deleteBtn = e.target.closest('.club-delete-btn');
-          if (!deleteBtn) return;
-          const clubId = deleteBtn.getAttribute('data-club');
-          if (!clubId) return;
-          customClubs = customClubs.filter(function (c) { return c.id !== clubId; });
-          delete customIcons[clubId];
-          saveCustomClubs(customClubs);
-          saveCustomIcons(customIcons);
-          let updated = false;
+        document.getElementById('btn-csv-export').addEventListener('click', function () {
+          const lines = ['馬名,馬齢,誕生年,性別,クラブ,勝利数,地方'];
           horses.forEach(function (h) {
-            if (h.club === clubId) {
-              h.club = DEFAULT_CLUBS[0].id;
-              updated = true;
-            }
+            const c = getClubById(normalizeClub(h.club));
+            lines.push([
+              csvCell(h.name),
+              csvCell(getAgeLabel(getHorseAge(h))),
+              csvCell(h.birthYear),
+              csvCell(h.sex === 'filly' ? '牝馬' : '牡馬'),
+              csvCell(c ? c.name : h.club),
+              csvCell(h.wins || 0),
+              csvCell(h.isLocal ? '地方' : '')
+            ].join(','));
           });
-          if (updated) saveData(horses);
-          refreshClubPreviews();
-          render();
-          showToast('クラブを削除しました');
+          const blob = new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url; a.download = 'racehorse_portfolio.csv';
+          document.body.appendChild(a); a.click(); document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+          showToast('CSVをダウンロードしました');
         });
 
-        newClubImageInput.addEventListener('change', function (e) {
+        function parseCsvLine(line) {
+          const res = [];
+          let cur = '', inQ = false;
+          for (let i = 0; i < line.length; i++) {
+            const ch = line[i];
+            if (inQ) {
+              if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+              else if (ch === '"') { inQ = false; }
+              else { cur += ch; }
+            } else {
+              if (ch === '"') inQ = true;
+              else if (ch === ',') { res.push(cur.trim()); cur = ''; }
+              else { cur += ch; }
+            }
+          }
+          res.push(cur.trim());
+          return res;
+        }
+
+        function parseIsLocalFlag(val) {
+          const s = String(val || '').trim().toLowerCase();
+          return s === '地方' || s === 'true' || s === '1' || s === 'yes' || s === '○' || s === '◯';
+        }
+
+        csvFileInput.addEventListener('change', function (e) {
           const file = e.target.files && e.target.files[0];
           if (!file) return;
           const reader = new FileReader();
           reader.onload = function (ev) {
-            pendingNewClubImage = ev.target.result;
-            renderNewClubPreview();
+            try {
+              const text = String(ev.target.result || '').replace(/^\uFEFF/, '');
+              const rows = text.split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean);
+              const curY = getCurrentYear();
+              const imported = [];
+              rows.forEach(function (line, idx) {
+                const cols = parseCsvLine(line);
+                if (cols.length < 4) return;
+                if (idx === 0 && (cols[0] === '馬名' || cols[0].toLowerCase() === 'name')) return;
+                const name = cols[0];
+                if (!name) return;
+                let birthYear, sexStr, clubStr, winsVal, isLocal = false;
+                if (cols.length >= 6) {
+                  // 6列以上: 馬名,馬齢(世代),誕生年(生年),性別,クラブ,勝利数(,地方)
+                  const by = parseInt(cols[2], 10);
+                  const ageNum = cols[1].indexOf('当') !== -1 ? 0 : (parseInt(cols[1].replace(/[^\d]/g, ''), 10) || 0);
+                  birthYear = (!isNaN(by) && by > 1990 && by <= curY) ? by : (curY - ageNum);
+                  sexStr = cols[3]; clubStr = cols[4]; winsVal = parseInt(cols[5], 10) || 0;
+                  if (cols.length >= 7) isLocal = parseIsLocalFlag(cols[6]);
+                } else if (cols.length === 5) {
+                  // 5列: 馬名,馬齢(or誕生年),性別,クラブ,勝利数
+                  const n1 = parseInt(cols[1].replace(/[^\d]/g, ''), 10);
+                  birthYear = (!isNaN(n1) && n1 > 1990 && n1 <= curY) ? n1 : (curY - (cols[1].indexOf('当') !== -1 ? 0 : (n1 || 0)));
+                  sexStr = cols[2]; clubStr = cols[3]; winsVal = parseInt(cols[4], 10) || 0;
+                } else {
+                  // 4列: 馬名,馬齢(or誕生年),性別,クラブ
+                  const n1 = parseInt(cols[1].replace(/[^\d]/g, ''), 10);
+                  birthYear = (!isNaN(n1) && n1 > 1990 && n1 <= curY) ? n1 : (curY - (cols[1].indexOf('当') !== -1 ? 0 : (n1 || 0)));
+                  sexStr = cols[2]; clubStr = cols[3]; winsVal = 0;
+                }
+                const sex = /牝|filly|f/i.test(sexStr) ? 'filly' : 'colt';
+                imported.push({
+                  id: 'h_' + Date.now() + '_' + idx,
+                  name: name,
+                  birthYear: birthYear,
+                  sex: sex,
+                  club: normalizeClub(clubStr),
+                  wins: Math.max(0, Math.min(20, winsVal)),
+                  isLocal: isLocal
+                });
+              });
+              if (imported.length === 0) { showToast('読み込めるデータがありませんでした'); return; }
+              const modeRadio = document.querySelector('input[name="csv-import-mode"]:checked');
+              const isReplace = modeRadio && modeRadio.value === 'replace';
+              horses = isReplace ? imported : horses.concat(imported);
+              saveJson(STORAGE_KEY, horses);
+              render();
+              closeCsvModal();
+              showToast(imported.length + '頭を' + (isReplace ? '入れ替え' : '追加') + 'ました');
+            } catch (err) {
+              showToast('CSVの読み込みに失敗しました');
+            }
           };
-          reader.readAsDataURL(file);
-          newClubImageInput.value = '';
+          reader.readAsText(file, 'UTF-8');
+          csvFileInput.value = '';
         });
 
-        document.getElementById('btn-clear-new-club-image').addEventListener('click', function () {
-          pendingNewClubImage = '';
-          renderNewClubPreview();
-        });
+        // --- High-DPI Native Canvas PNG Exporter ---
+        const exportModal = document.getElementById('export-modal');
+        const exportPreviewImg = document.getElementById('export-preview-img');
+        const exportGuideText = document.getElementById('export-guide-text');
+        const btnSharePng = document.getElementById('btn-share-png');
+        const btnOpenTab = document.getElementById('btn-open-tab');
+        const btnDownloadPng = document.getElementById('btn-download-png');
+        let lastExportDataUrl = '';
+        let lastExportBlob = null;
 
-        addClubForm.addEventListener('submit', function (e) {
-          e.preventDefault();
-          const name = newClubName.value.trim();
-          if (!name) return;
-          if (!pendingNewClubImage) {
-            showToast('勝負服の画像を選択してください');
-            return;
-          }
-          const id = 'club_' + Date.now();
-          customClubs.push({ id: id, name: name });
-          saveCustomClubs(customClubs);
-          customIcons[id] = pendingNewClubImage;
-          saveCustomIcons(customIcons);
-          newClubName.value = '';
-          pendingNewClubImage = '';
-          refreshClubPreviews();
-          showToast('「' + name + '」を追加しました');
-        });
-
-        // High-Resolution Native Canvas Exporter
-        function loadImageAsync(src) {
+        function loadImgAsync(src) {
           return new Promise(function (resolve) {
             if (!src) { resolve(null); return; }
             const img = new Image();
@@ -1840,388 +1365,255 @@
             img.src = src;
           });
         }
+        function drawRoundRect(c, x, y, w, h, r) {
+          c.beginPath();
+          c.moveTo(x + r, y); c.lineTo(x + w - r, y); c.quadraticCurveTo(x + w, y, x + w, y + r);
+          c.lineTo(x + w, y + h - r); c.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+          c.lineTo(x + r, y + h); c.quadraticCurveTo(x, y + h, x, y + h - r);
+          c.lineTo(x, y + r); c.quadraticCurveTo(x, y, x + r, y); c.closePath();
+        }
 
         async function generatePortfolioCanvas() {
-          if (document.fonts && document.fonts.ready) {
-            try { await document.fonts.ready; } catch (e) {}
-          }
-
-          const W = 580;
-          const padX = 10;
-          const padTop = 10;
-          const padBottom = 12;
+          if (document.fonts && document.fonts.ready) { try { await document.fonts.ready; } catch (e) {} }
+          const isClub = viewMode === 'club';
+          const W = 580, padX = 10, padTop = 10, padBottom = 12;
           const tableW = W - padX * 2;
-          const colAgeW = Math.round(tableW * 0.10);
-          const colColtW = Math.round(tableW * 0.45);
-          const colFillyW = tableW - colAgeW - colColtW;
+          const colLeftW = Math.round(tableW * (isClub ? 0.20 : 0.10));
+          const colColtW = Math.round(tableW * (isClub ? 0.40 : 0.45));
+          const colFillyW = tableW - colLeftW - colColtW;
 
           const trimmedAcc = (accountName || '').trim();
-          const accBarH = trimmedAcc ? 46 : 0;
-          const accGap = trimmedAcc ? 8 : 0;
-          const headerH = 64;
-          const headerGap = 8;
-          const theadH = 34;
-          const tfootH = 36;
-          const rowPadY = 8;
-          const itemH = 26;
+          const accBarH = trimmedAcc ? 46 : 0, accGap = trimmedAcc ? 8 : 0;
+          const headerH = 64, headerGap = 8, theadH = 34, tfootH = 36, rowPadY = 8, itemH = 26;
 
-          const ageSet = new Set();
-          horses.forEach(function (h) { ageSet.add(h.age); });
-          const ages = Array.from(ageSet).sort(function (a, b) { return b - a; });
+          const rowsData = isClub
+            ? getClubGroups().map(function (g) {
+                return { clubId: g.clubId, clubName: g.clubName, colts: g.colts, fillies: g.fillies, total: g.total, height: Math.max(58, rowPadY * 2 + Math.max(1, g.colts.length, g.fillies.length) * itemH) };
+              })
+            : Array.from(new Set(horses.map(getHorseAge))).sort(function (a, b) { return b - a; }).map(function (age) {
+                const colts = horses.filter(function (h) { return getHorseAge(h) === age && h.sex === 'colt'; });
+                const fillies = horses.filter(function (h) { return getHorseAge(h) === age && h.sex === 'filly'; });
+                return { age: age, colts: colts, fillies: fillies, total: colts.length + fillies.length, height: rowPadY * 2 + Math.max(1, colts.length, fillies.length) * itemH };
+              });
 
-          const rowsData = ages.map(function (age) {
-            const colts = horses.filter(function (h) { return h.age === age && h.sex === 'colt'; });
-            const fillies = horses.filter(function (h) { return h.age === age && h.sex === 'filly'; });
-            const maxLines = Math.max(1, colts.length, fillies.length);
-            const h = rowPadY * 2 + maxLines * itemH;
-            return { age: age, colts: colts, fillies: fillies, height: h };
-          });
-
-          const bodyH = rowsData.length > 0
-            ? rowsData.reduce(function (acc, r) { return acc + r.height; }, 0)
-            : 60;
-
+          const bodyH = rowsData.length > 0 ? rowsData.reduce(function (a, r) { return a + r.height; }, 0) : 60;
           const H = padTop + accBarH + accGap + headerH + headerGap + theadH + bodyH + tfootH + padBottom;
 
-          // スマホ等のCanvas上限（高さ・総ピクセル数）を超えないよう自動で解像度倍率を調整
-          const MAX_CANVAS_HEIGHT = 4096;
-          const MAX_CANVAS_PIXELS = 12000000;
           let dpr = 2;
-          if (H * dpr > MAX_CANVAS_HEIGHT) {
-            dpr = MAX_CANVAS_HEIGHT / H;
-          }
-          if ((W * dpr) * (H * dpr) > MAX_CANVAS_PIXELS) {
-            dpr = Math.min(dpr, Math.sqrt(MAX_CANVAS_PIXELS / (W * H)));
-          }
+          if (H * dpr > 4096) dpr = 4096 / H;
+          if ((W * dpr) * (H * dpr) > 12000000) dpr = Math.min(dpr, Math.sqrt(12000000 / (W * H)));
           dpr = Math.max(0.75, Math.min(2, dpr));
 
-          const clubIdsNeeded = new Set();
-          const winsNeeded = new Set();
-          horses.forEach(function (h) {
-            clubIdsNeeded.add(normalizeClub(h.club));
-            if (h.wins > 0) winsNeeded.add(h.wins);
-          });
-
-          const silkImages = {};
-          const medalImages = {};
+          const silkImages = {}, medalImages = {};
           let avatarImg = null;
-          const preloadPromises = [];
-
-          if (trimmedAcc && accountAvatar) {
-            preloadPromises.push(
-              loadImageAsync(accountAvatar).then(function (img) { avatarImg = img; })
-            );
-          }
-          clubIdsNeeded.forEach(function (cid) {
-            preloadPromises.push(
-              loadImageAsync(getClubIconSrc(cid)).then(function (img) { silkImages[cid] = img; })
-            );
+          const jobs = [];
+          if (trimmedAcc && accountAvatar) jobs.push(loadImgAsync(accountAvatar).then(function (img) { avatarImg = img; }));
+          new Set(horses.map(function (h) { return normalizeClub(h.club); })).forEach(function (cid) {
+            jobs.push(loadImgAsync(getClubIconSrc(cid)).then(function (img) { silkImages[cid] = img; }));
           });
-          winsNeeded.forEach(function (w) {
-            preloadPromises.push(
-              loadImageAsync(getMedalDataUrl(w)).then(function (img) { medalImages[w] = img; })
-            );
+          new Set(horses.filter(function (h) { return h.wins > 0; }).map(function (h) { return h.wins; })).forEach(function (w) {
+            jobs.push(loadImgAsync(getMedalDataUrl(w)).then(function (img) { medalImages[w] = img; }));
           });
-          await Promise.all(preloadPromises);
+          await Promise.all(jobs);
 
           const canvas = document.createElement('canvas');
           canvas.width = Math.max(1, Math.round(W * dpr));
           canvas.height = Math.max(1, Math.round(H * dpr));
           const ctx = canvas.getContext('2d');
-          if (!ctx) throw new Error('Canvas 2D context is unavailable');
           ctx.scale(canvas.width / W, canvas.height / H);
 
           ctx.fillStyle = '#FAF7F0';
           ctx.fillRect(0, 0, W, H);
-
           let curY = padTop;
 
-          // 1. Independent Account Name Bar
+          // 1. Account Bar
           if (trimmedAcc) {
-            const accGrad = ctx.createLinearGradient(0, curY, 0, curY + accBarH);
-            accGrad.addColorStop(0, '#FBF9F2');
-            accGrad.addColorStop(1, '#F1E8D2');
-            ctx.fillStyle = accGrad;
-            ctx.fillRect(padX, curY, tableW, accBarH);
-
-            ctx.strokeStyle = '#C5A059';
-            ctx.lineWidth = 1.5;
-            ctx.strokeRect(padX + 0.75, curY + 0.75, tableW - 1.5, accBarH - 1.5);
-
-            ctx.strokeStyle = 'rgba(197, 160, 89, 0.75)';
-            ctx.lineWidth = 0.8;
-            ctx.strokeRect(padX + 4, curY + 4, tableW - 8, accBarH - 8);
-
-            const centerY = curY + accBarH / 2 + 1;
+            const ag = ctx.createLinearGradient(0, curY, 0, curY + accBarH);
+            ag.addColorStop(0, '#FBF9F2'); ag.addColorStop(1, '#F1E8D2');
+            ctx.fillStyle = ag; ctx.fillRect(padX, curY, tableW, accBarH);
+            ctx.strokeStyle = '#C5A059'; ctx.lineWidth = 1.5; ctx.strokeRect(padX + 0.75, curY + 0.75, tableW - 1.5, accBarH - 1.5);
+            ctx.strokeStyle = 'rgba(197,160,89,0.75)'; ctx.lineWidth = 0.8; ctx.strokeRect(padX + 4, curY + 4, tableW - 8, accBarH - 8);
+            const cy = curY + accBarH / 2 + 1;
             ctx.textBaseline = 'middle';
-            ctx.textAlign = 'left';
-
             ctx.font = '700 19px "Noto Serif JP", serif';
-            const nameW = ctx.measureText(trimmedAcc).width;
+            const nW = ctx.measureText(trimmedAcc).width;
             ctx.font = '700 14px "Noto Serif JP", serif';
-            const suffixText = 'さんの出資馬';
-            const suffixW = ctx.measureText(suffixText).width;
-            const diamondGap = 14;
-            const avatarSize = avatarImg ? 32 : 0;
-            const avatarGap = avatarImg ? 8 : 0;
-            const totalContentW = avatarSize + avatarGap + nameW + 4 + suffixW;
-            const startX = (W - totalContentW) / 2;
-
-            ctx.fillStyle = '#C5A059';
-            ctx.font = '700 10px sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText('◆', startX - diamondGap, centerY);
-            ctx.fillText('◆', startX + totalContentW + diamondGap, centerY);
-
-            let textStartX = startX;
+            const sW = ctx.measureText('さんの出資馬').width;
+            const avSize = avatarImg ? 32 : 0, avGap = avatarImg ? 8 : 0;
+            const totW = avSize + avGap + nW + 4 + sW;
+            const sx = (W - totW) / 2;
+            ctx.fillStyle = '#C5A059'; ctx.font = '700 10px sans-serif'; ctx.textAlign = 'center';
+            ctx.fillText('◆', sx - 14, cy); ctx.fillText('◆', sx + totW + 14, cy);
+            let tx = sx;
             if (avatarImg) {
-              const avCx = startX + avatarSize / 2;
-              const avCy = curY + accBarH / 2;
-              const avR = avatarSize / 2;
-              ctx.save();
-              ctx.beginPath();
-              ctx.arc(avCx, avCy, avR, 0, Math.PI * 2);
-              ctx.closePath();
-              ctx.clip();
-              ctx.drawImage(avatarImg, startX, avCy - avR, avatarSize, avatarSize);
-              ctx.restore();
-
-              ctx.beginPath();
-              ctx.arc(avCx, avCy, avR, 0, Math.PI * 2);
-              ctx.strokeStyle = '#C5A059';
-              ctx.lineWidth = 1.5;
-              ctx.stroke();
-
-              textStartX = startX + avatarSize + avatarGap;
+              const avCy = curY + accBarH / 2, r = avSize / 2;
+              ctx.save(); ctx.beginPath(); ctx.arc(sx + r, avCy, r, 0, Math.PI * 2); ctx.clip();
+              ctx.drawImage(avatarImg, sx, avCy - r, avSize, avSize); ctx.restore();
+              ctx.beginPath(); ctx.arc(sx + r, avCy, r, 0, Math.PI * 2); ctx.strokeStyle = '#C5A059'; ctx.lineWidth = 1.5; ctx.stroke();
+              tx = sx + avSize + avGap;
             }
-
-            ctx.textAlign = 'left';
-            ctx.fillStyle = '#173B2A';
-            ctx.font = '700 19px "Noto Serif JP", serif';
-            ctx.fillText(trimmedAcc, textStartX, centerY);
-
-            ctx.fillStyle = '#6B5324';
-            ctx.font = '700 14px "Noto Serif JP", serif';
-            ctx.fillText(suffixText, textStartX + nameW + 4, centerY + 1.5);
-
+            ctx.textAlign = 'left'; ctx.fillStyle = '#173B2A'; ctx.font = '700 19px "Noto Serif JP", serif';
+            ctx.fillText(trimmedAcc, tx, cy);
+            ctx.fillStyle = '#6B5324'; ctx.font = '700 14px "Noto Serif JP", serif';
+            ctx.fillText('さんの出資馬', tx + nW + 4, cy + 1.5);
             curY += accBarH + accGap;
           }
 
-          // 2. Deep Forest Green Header Banner
-          ctx.fillStyle = '#173B2A';
-          ctx.fillRect(padX, curY, tableW, headerH);
-
-          ctx.strokeStyle = '#C5A059';
-          ctx.lineWidth = 1.4;
-          ctx.strokeRect(padX + 6, curY + 6, tableW - 12, headerH - 12);
-          ctx.strokeStyle = 'rgba(197, 160, 89, 0.72)';
-          ctx.lineWidth = 0.8;
-          ctx.strokeRect(padX + 9.5, curY + 9.5, tableW - 19, headerH - 19);
-
-          ctx.textAlign = 'center';
-          ctx.textBaseline = 'middle';
-          ctx.fillStyle = '#D4B46A';
-          ctx.font = '700 21px "Noto Serif JP", serif';
-          ctx.fillText('出資馬 世代別ポートフォリオ', W / 2, curY + headerH * 0.43);
-
-          ctx.fillStyle = '#B8A26B';
-          ctx.font = '500 9.5px "Noto Sans JP", sans-serif';
-          ctx.fillText('R A C E H O R S E   G E N E R A T I O N A L   P O R T F O L I O', W / 2, curY + headerH * 0.76);
-
+          // 2. Header Banner
+          ctx.fillStyle = '#173B2A'; ctx.fillRect(padX, curY, tableW, headerH);
+          ctx.strokeStyle = '#C5A059'; ctx.lineWidth = 1.4; ctx.strokeRect(padX + 6, curY + 6, tableW - 12, headerH - 12);
+          ctx.strokeStyle = 'rgba(197,160,89,0.72)'; ctx.lineWidth = 0.8; ctx.strokeRect(padX + 9.5, curY + 9.5, tableW - 19, headerH - 19);
+          ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          ctx.fillStyle = '#D4B46A'; ctx.font = '700 21px "Noto Serif JP", serif';
+          ctx.fillText(isClub ? '出資馬 クラブ別ポートフォリオ' : '出資馬 世代別ポートフォリオ', W / 2, curY + headerH * 0.43);
+          ctx.fillStyle = '#B8A26B'; ctx.font = '500 9.5px "Noto Sans JP", sans-serif';
+          ctx.fillText(isClub ? 'R A C E H O R S E   C L U B   P O R T F O L I O' : 'R A C E H O R S E   G E N E R A T I O N A L   P O R T F O L I O', W / 2, curY + headerH * 0.76);
           curY += headerH + headerGap;
 
           // 3. Table Header
-          const xAge = padX;
-          const xColt = xAge + colAgeW;
-          const xFilly = xColt + colColtW;
-
-          ctx.fillStyle = '#173B2A';
-          ctx.fillRect(padX, curY, tableW, theadH);
-
-          ctx.fillStyle = '#FFFFFF';
-          ctx.font = '700 13.5px "Noto Sans JP", sans-serif';
-          ctx.textAlign = 'center';
-          ctx.textBaseline = 'middle';
-          ctx.fillText('世代', xAge + colAgeW / 2, curY + theadH / 2 + 0.5);
+          const xLeft = padX, xColt = xLeft + colLeftW, xFilly = xColt + colColtW;
+          ctx.fillStyle = '#173B2A'; ctx.fillRect(padX, curY, tableW, theadH);
+          ctx.fillStyle = '#FFF'; ctx.font = '700 13.5px "Noto Sans JP", sans-serif';
+          ctx.fillText(isClub ? 'クラブ' : '世代', xLeft + colLeftW / 2, curY + theadH / 2 + 0.5);
           ctx.fillText('牡馬', xColt + colColtW / 2, curY + theadH / 2 + 0.5);
           ctx.fillText('牝馬', xFilly + colFillyW / 2, curY + theadH / 2 + 0.5);
-
-          ctx.strokeStyle = '#C5A059';
-          ctx.lineWidth = 1;
-          ctx.strokeRect(padX, curY, tableW, theadH);
-          ctx.beginPath();
-          ctx.moveTo(xColt, curY); ctx.lineTo(xColt, curY + theadH);
-          ctx.moveTo(xFilly, curY); ctx.lineTo(xFilly, curY + theadH);
-          ctx.stroke();
-
+          ctx.strokeStyle = '#C5A059'; ctx.lineWidth = 1; ctx.strokeRect(padX, curY, tableW, theadH);
+          ctx.beginPath(); ctx.moveTo(xColt, curY); ctx.lineTo(xColt, curY + theadH); ctx.moveTo(xFilly, curY); ctx.lineTo(xFilly, curY + theadH); ctx.stroke();
           curY += theadH;
 
-          // 4. Table Body Rows
-          function drawHorseList(list, colX, colW, rowTop, rowH) {
+          // 4. Table Body
+          function drawList(list, colX, colW, rowTop, rowH) {
             if (!list || list.length === 0) {
-              ctx.fillStyle = '#9A907D';
-              ctx.font = '500 13px "Noto Sans JP", sans-serif';
-              ctx.textAlign = 'center';
-              ctx.textBaseline = 'middle';
+              ctx.fillStyle = '#9A907D'; ctx.font = '500 13px "Noto Sans JP", sans-serif';
+              ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
               ctx.fillText('—', colX + colW / 2, rowTop + rowH / 2);
               return;
             }
-            const iconW = 24;
-            const iconH = 19;
-            const medalSize = 19;
-            const leftPad = 10;
-
+            const iconW = 24, iconH = 19, badgeW = 30, badgeH = 17, localW = 28, localH = 16, medalS = 19, leftPad = isClub ? 8 : 10;
             list.forEach(function (h, i) {
-              const centerY = rowTop + rowPadY + i * itemH + itemH / 2;
-              let cursorX = colX + leftPad;
-
-              const sImg = silkImages[normalizeClub(h.club)];
-              if (sImg) {
-                ctx.drawImage(sImg, cursorX, centerY - iconH / 2, iconW, iconH);
+              const cy = rowTop + rowPadY + i * itemH + itemH / 2;
+              let cx = colX + leftPad;
+              if (isClub) {
+                drawRoundRect(ctx, cx, cy - badgeH / 2, badgeW, badgeH, 3);
+                ctx.fillStyle = '#173B2A'; ctx.fill();
+                ctx.strokeStyle = '#C5A059'; ctx.lineWidth = 1; ctx.stroke();
+                ctx.fillStyle = '#FBF9F2'; ctx.font = '700 10px "Noto Sans JP", sans-serif';
+                ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+                ctx.fillText(getAgeLabel(getHorseAge(h)), cx + badgeW / 2, cy + 0.5);
+                cx += badgeW + 6;
+              } else {
+                const sImg = silkImages[normalizeClub(h.club)];
+                if (sImg) ctx.drawImage(sImg, cx, cy - iconH / 2, iconW, iconH);
+                cx += iconW + 6;
               }
-              cursorX += iconW + 6;
-
-              const rightReserve = (h.wins > 0 && medalImages[h.wins]) ? (medalSize + 5 + 6) : 6;
-              const maxTextW = Math.max(40, (colX + colW) - cursorX - rightReserve);
-
-              let fontSize = 15.5;
+              const hasLocal = Boolean(h.isLocal);
+              const hasMedal = h.wins > 0 && Boolean(medalImages[h.wins]);
+              const reserve = 6 + (hasLocal ? (localW + 4) : 0) + (hasMedal ? (medalS + 5) : 0);
+              const maxW = Math.max(40, (colX + colW) - cx - reserve);
+              let fs = isClub ? 14.5 : 15.5;
               ctx.fillStyle = '#1A1A1A';
-              ctx.font = '700 ' + fontSize + 'px "Noto Sans JP", sans-serif';
-              let textW = ctx.measureText(h.name).width;
-              while (textW > maxTextW && fontSize > 10) {
-                fontSize -= 0.5;
-                ctx.font = '700 ' + fontSize + 'px "Noto Sans JP", sans-serif';
-                textW = ctx.measureText(h.name).width;
+              ctx.font = '700 ' + fs + 'px "Noto Sans JP", sans-serif';
+              let tw = ctx.measureText(h.name).width;
+              while (tw > maxW && fs > 9.5) {
+                fs -= 0.5; ctx.font = '700 ' + fs + 'px "Noto Sans JP", sans-serif'; tw = ctx.measureText(h.name).width;
               }
-
-              ctx.textAlign = 'left';
-              ctx.textBaseline = 'middle';
-              ctx.fillText(h.name, cursorX, centerY + 0.5);
-
-              cursorX += textW + 5;
-
-              if (h.wins > 0 && medalImages[h.wins]) {
-                ctx.drawImage(medalImages[h.wins], cursorX, centerY - medalSize / 2, medalSize, medalSize);
+              ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+              ctx.fillText(h.name, cx, cy + 0.5);
+              let cursorX = cx + tw;
+              if (hasLocal) {
+                cursorX += 4;
+                drawRoundRect(ctx, cursorX, cy - localH / 2, localW, localH, 3);
+                ctx.fillStyle = '#8B1E1E'; ctx.fill();
+                ctx.strokeStyle = '#C5A059'; ctx.lineWidth = 1; ctx.stroke();
+                ctx.fillStyle = '#FFFFFF'; ctx.font = '700 9.5px "Noto Sans JP", sans-serif';
+                ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+                ctx.fillText('地方', cursorX + localW / 2, cy + 0.5);
+                cursorX += localW;
+              }
+              if (hasMedal) {
+                ctx.drawImage(medalImages[h.wins], cursorX + 5, cy - medalS / 2, medalS, medalS);
               }
             });
           }
 
           if (rowsData.length === 0) {
-            ctx.fillStyle = '#FBF9F2';
-            ctx.fillRect(padX, curY, tableW, bodyH);
-            ctx.fillStyle = '#6B6356';
-            ctx.font = '500 12.5px "Noto Sans JP", sans-serif';
-            ctx.textAlign = 'center';
-            ctx.textBaseline = 'middle';
+            ctx.fillStyle = '#FBF9F2'; ctx.fillRect(padX, curY, tableW, bodyH);
+            ctx.fillStyle = '#6B6356'; ctx.font = '500 12.5px "Noto Sans JP", sans-serif';
+            ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
             ctx.fillText('出資馬が登録されていません', W / 2, curY + bodyH / 2);
-            ctx.strokeStyle = '#C5A059';
-            ctx.lineWidth = 1;
-            ctx.strokeRect(padX, curY, tableW, bodyH);
+            ctx.strokeStyle = '#C5A059'; ctx.lineWidth = 1; ctx.strokeRect(padX, curY, tableW, bodyH);
             curY += bodyH;
           } else {
             rowsData.forEach(function (r, idx) {
               ctx.fillStyle = idx % 2 === 0 ? '#FBF9F2' : '#F4EFE2';
               ctx.fillRect(padX, curY, tableW, r.height);
-
-              const rowTotal = r.colts.length + r.fillies.length;
-              ctx.textAlign = 'center';
-              ctx.textBaseline = 'middle';
-              ctx.fillStyle = '#173B2A';
-              ctx.font = '700 13.5px "Noto Sans JP", sans-serif';
-              ctx.fillText(getAgeLabel(r.age), xAge + colAgeW / 2, curY + r.height / 2 - 7);
-              ctx.fillStyle = '#5C5343';
-              ctx.font = '500 11px "Noto Sans JP", sans-serif';
-              ctx.fillText('(' + rowTotal + ')', xAge + colAgeW / 2, curY + r.height / 2 + 8);
-
-              drawHorseList(r.colts, xColt, colColtW, curY, r.height);
-              drawHorseList(r.fillies, xFilly, colFillyW, curY, r.height);
-
-              ctx.strokeStyle = '#C5A059';
-              ctx.lineWidth = 1;
-              ctx.strokeRect(padX, curY, tableW, r.height);
-              ctx.beginPath();
-              ctx.moveTo(xColt, curY); ctx.lineTo(xColt, curY + r.height);
-              ctx.moveTo(xFilly, curY); ctx.lineTo(xFilly, curY + r.height);
-              ctx.stroke();
-
+              ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+              if (isClub) {
+                const mx = xLeft + colLeftW / 2, my = curY + r.height / 2;
+                const sImg = silkImages[r.clubId];
+                if (sImg) ctx.drawImage(sImg, mx - 13, my - 23, 26, 20);
+                let cf = 11;
+                ctx.fillStyle = '#173B2A'; ctx.font = '700 ' + cf + 'px "Noto Sans JP", sans-serif';
+                while (ctx.measureText(r.clubName).width > colLeftW - 6 && cf > 8) { cf -= 0.5; ctx.font = '700 ' + cf + 'px "Noto Sans JP", sans-serif'; }
+                ctx.fillText(r.clubName, mx, my + 5);
+                ctx.fillStyle = '#5C5343'; ctx.font = '500 10.5px "Noto Sans JP", sans-serif';
+                ctx.fillText('(' + r.total + ')', mx, my + 18);
+              } else {
+                ctx.fillStyle = '#173B2A'; ctx.font = '700 13.5px "Noto Sans JP", sans-serif';
+                ctx.fillText(getAgeLabel(r.age), xLeft + colLeftW / 2, curY + r.height / 2 - 7);
+                ctx.fillStyle = '#5C5343'; ctx.font = '500 11px "Noto Sans JP", sans-serif';
+                ctx.fillText('(' + r.total + ')', xLeft + colLeftW / 2, curY + r.height / 2 + 8);
+              }
+              drawList(r.colts, xColt, colColtW, curY, r.height);
+              drawList(r.fillies, xFilly, colFillyW, curY, r.height);
+              ctx.strokeStyle = '#C5A059'; ctx.lineWidth = 1; ctx.strokeRect(padX, curY, tableW, r.height);
+              ctx.beginPath(); ctx.moveTo(xColt, curY); ctx.lineTo(xColt, curY + r.height); ctx.moveTo(xFilly, curY); ctx.lineTo(xFilly, curY + r.height); ctx.stroke();
               curY += r.height;
             });
           }
 
-          // 5. Table Footer (Totals)
-          const footGrad = ctx.createLinearGradient(padX, 0, padX + tableW, 0);
-          footGrad.addColorStop(0, '#D5B567');
-          footGrad.addColorStop(0.5, '#E3CA85');
-          footGrad.addColorStop(1, '#D5B567');
-          ctx.fillStyle = footGrad;
-          ctx.fillRect(padX, curY, tableW, tfootH);
-
-          const coltCount = horses.filter(function (h) { return h.sex === 'colt'; }).length;
-          const fillyCount = horses.filter(function (h) { return h.sex === 'filly'; }).length;
-
-          ctx.fillStyle = '#1A1A1A';
-          ctx.textAlign = 'center';
-          ctx.textBaseline = 'middle';
-          ctx.font = '700 11.5px "Noto Sans JP", sans-serif';
-          ctx.fillText('合計', xAge + colAgeW / 2, curY + tfootH * 0.34);
-          ctx.font = '700 11px "Noto Sans JP", sans-serif';
-          ctx.fillText('(' + horses.length + ')', xAge + colAgeW / 2, curY + tfootH * 0.72);
-
+          // 5. Table Footer
+          const fg = ctx.createLinearGradient(padX, 0, padX + tableW, 0);
+          fg.addColorStop(0, '#D5B567'); fg.addColorStop(0.5, '#E3CA85'); fg.addColorStop(1, '#D5B567');
+          ctx.fillStyle = fg; ctx.fillRect(padX, curY, tableW, tfootH);
+          const cc = horses.filter(function (h) { return h.sex === 'colt'; }).length;
+          const fc = horses.filter(function (h) { return h.sex === 'filly'; }).length;
+          ctx.fillStyle = '#1A1A1A'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          ctx.font = '700 11.5px "Noto Sans JP", sans-serif'; ctx.fillText('合計', xLeft + colLeftW / 2, curY + tfootH * 0.34);
+          ctx.font = '700 11px "Noto Sans JP", sans-serif'; ctx.fillText('(' + horses.length + ')', xLeft + colLeftW / 2, curY + tfootH * 0.72);
           ctx.font = '700 13.5px "Noto Sans JP", sans-serif';
-          ctx.fillText('(' + coltCount + ')', xColt + colColtW / 2, curY + tfootH / 2 + 0.5);
-          ctx.fillText('(' + fillyCount + ')', xFilly + colFillyW / 2, curY + tfootH / 2 + 0.5);
-
-          ctx.strokeStyle = '#C5A059';
-          ctx.lineWidth = 1.2;
-          ctx.strokeRect(padX, curY, tableW, tfootH);
-          ctx.beginPath();
-          ctx.moveTo(xColt, curY); ctx.lineTo(xColt, curY + tfootH);
-          ctx.moveTo(xFilly, curY); ctx.lineTo(xFilly, curY + tfootH);
-          ctx.stroke();
-
+          ctx.fillText('(' + cc + ')', xColt + colColtW / 2, curY + tfootH / 2 + 0.5);
+          ctx.fillText('(' + fc + ')', xFilly + colFillyW / 2, curY + tfootH / 2 + 0.5);
+          ctx.strokeStyle = '#C5A059'; ctx.lineWidth = 1.2; ctx.strokeRect(padX, curY, tableW, tfootH);
+          ctx.beginPath(); ctx.moveTo(xColt, curY); ctx.lineTo(xColt, curY + tfootH); ctx.moveTo(xFilly, curY); ctx.lineTo(xFilly, curY + tfootH); ctx.stroke();
           return canvas;
         }
 
-        function closeExportModal() {
-          exportModal.classList.add('hidden');
-          exportModal.classList.remove('flex');
-        }
+        function getExportFileName() { return viewMode === 'club' ? 'racehorse_portfolio_club.png' : 'racehorse_portfolio.png'; }
+        function closeExportModal() { exportModal.classList.add('hidden'); exportModal.classList.remove('flex'); }
 
         document.getElementById('btn-export-png').addEventListener('click', async function () {
           try {
             showToast('画像を生成中...');
             const canvas = await generatePortfolioCanvas();
             lastExportDataUrl = canvas.toDataURL('image/png');
-            lastExportBlob = await new Promise(function (resolve) {
-              if (typeof canvas.toBlob === 'function') {
-                canvas.toBlob(function (b) { resolve(b || null); }, 'image/png');
-              } else {
-                resolve(null);
-              }
+            lastExportBlob = await new Promise(function (res) {
+              if (typeof canvas.toBlob === 'function') canvas.toBlob(function (b) { res(b || null); }, 'image/png');
+              else res(null);
             });
-
             exportPreviewImg.src = lastExportDataUrl;
-
-            const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-            let canShareFile = false;
+            const mobile = isMobileOrTouch();
+            let canShare = false;
             try {
               if (lastExportBlob && typeof navigator.canShare === 'function' && typeof File === 'function') {
-                canShareFile = navigator.canShare({
-                  files: [new File([lastExportBlob], 'racehorse_portfolio.png', { type: 'image/png' })]
-                });
+                canShare = navigator.canShare({ files: [new File([lastExportBlob], getExportFileName(), { type: 'image/png' })] });
               }
-            } catch (shareCheckErr) {
-              canShareFile = false;
-            }
-
-            if (isMobile) {
-              btnDownloadPng.classList.add('hidden');
-              exportGuideText.innerHTML = '📱 <strong>スマホでの保存方法：</strong><br>下の画像を<strong>長押し →「写真に保存」</strong>（または「共有 / 写真に保存」ボタン）を選んでください。';
-            } else {
-              btnDownloadPng.classList.remove('hidden');
-              exportGuideText.innerHTML = '💻 <strong>保存方法：</strong><br>下の「画像をダウンロード」ボタン、または画像を右クリックして保存してください。';
-            }
-
+            } catch (err) { canShare = false; }
+            btnSharePng.classList.toggle('hidden', !canShare);
+            btnDownloadPng.classList.toggle('hidden', mobile);
+            exportGuideText.innerHTML = mobile
+              ? '📱 <strong>スマホでの保存方法：</strong><br>下の画像を<strong>長押し →「写真に保存」</strong>（または「共有 / 写真に保存」ボタン）を選んでください。'
+              : '💻 <strong>保存方法：</strong><br>下の「画像をダウンロード」ボタン、または画像を右クリックして保存してください。';
             exportModal.classList.remove('hidden');
             exportModal.classList.add('flex');
           } catch (err) {
@@ -2233,70 +1625,43 @@
         btnSharePng.addEventListener('click', async function () {
           if (!lastExportBlob) return;
           try {
-            const file = new File([lastExportBlob], 'racehorse_portfolio.png', { type: 'image/png' });
             await navigator.share({
-              files: [file],
-              title: '出資馬 世代別ポートフォリオ'
+              files: [new File([lastExportBlob], getExportFileName(), { type: 'image/png' })],
+              title: viewMode === 'club' ? '出資馬 クラブ別ポートフォリオ' : '出資馬 世代別ポートフォリオ'
             });
           } catch (err) {
-            if (err && err.name !== 'AbortError') {
-              showToast('共有を開けませんでした。画像を長押しして保存してください');
-            }
+            if (err && err.name !== 'AbortError') showToast('共有を開けませんでした。画像を長押しして保存してください');
           }
         });
-
         btnOpenTab.addEventListener('click', function () {
           if (!lastExportDataUrl) return;
-          const win = window.open();
-          if (win) {
-            win.document.write(
-              '<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>出資馬 世代別ポートフォリオ</title></head>' +
-              '<body style="margin:0;background:#EFECE4;display:flex;flex-direction:column;align-items:center;padding:16px;font-family:sans-serif;">' +
-              '<p style="font-size:13px;color:#173B2A;margin:0 0 12px;">画像を長押し（PCは右クリック）して保存してください</p>' +
-              '<img src="' + lastExportDataUrl + '" style="max-width:100%;height:auto;border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,0.15);" alt="出資馬 世代別ポートフォリオ">' +
-              '</body></html>'
-            );
-            win.document.close();
+          const w = window.open();
+          if (w) {
+            w.document.write('<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>出資馬ポートフォリオ</title></head><body style="margin:0;background:#EFECE4;display:flex;flex-direction:column;align-items:center;padding:16px;font-family:sans-serif;"><p style="font-size:13px;color:#173B2A;margin:0 0 12px;">画像を長押し（PCは右クリック）して保存してください</p><img src="' + lastExportDataUrl + '" style="max-width:100%;height:auto;border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,0.15);" alt="出資馬ポートフォリオ"></body></html>');
+            w.document.close();
           } else {
-            showToast('ポップアップがブロックされました。下の画像を長押しして保存してください');
+            showToast('ポップアップがブロックされました。画像を長押しして保存してください');
           }
         });
-
         btnDownloadPng.addEventListener('click', function () {
           if (!lastExportDataUrl) return;
-          const link = document.createElement('a');
-          link.href = lastExportDataUrl;
-          link.download = 'racehorse_portfolio.png';
-          document.body.appendChild(link);
-          link.click();
-          document.body.removeChild(link);
+          const a = document.createElement('a');
+          a.href = lastExportDataUrl; a.download = getExportFileName();
+          document.body.appendChild(a); a.click(); document.body.removeChild(a);
           showToast('画像をダウンロードしました');
         });
-
         document.getElementById('btn-close-export-modal').addEventListener('click', closeExportModal);
         document.getElementById('btn-done-export-modal').addEventListener('click', closeExportModal);
-        exportModal.addEventListener('click', function (e) {
-          if (e.target === exportModal) closeExportModal();
-        });
+        exportModal.addEventListener('click', function (e) { if (e.target === exportModal) closeExportModal(); });
 
-        // Initial Render
         render();
-
-        let resizeTimer = null;
-        window.addEventListener('resize', function () {
-          if (resizeTimer) clearTimeout(resizeTimer);
-          resizeTimer = setTimeout(fitHorseRows, 80);
-        });
-        if (document.fonts && document.fonts.ready) {
-          document.fonts.ready.then(fitHorseRows);
-        }
+        let rt = null;
+        window.addEventListener('resize', function () { if (rt) clearTimeout(rt); rt = setTimeout(fitHorseRows, 80); });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHorseRows);
       }
 
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initApp);
-      } else {
-        initApp();
-      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initApp);
+      else initApp();
     })();
   </script>
 </body>
